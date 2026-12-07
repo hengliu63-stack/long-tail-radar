@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail Radar — Solana 长尾异动雷达</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--mut:#8b949e;--acc:#58a6ff;--green:#3fb950;--red:#f85149;--amber:#d29922}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:20px}
+h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
+.sub{color:var(--mut);margin:6px 0 0}
+.badge{display:inline-block;margin-top:10px;padding:3px 10px;border:1px solid var(--line);border-radius:20px;color:var(--mut);font-size:13px}
+.badge b{color:var(--txt)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:18px 0}
+h2{font-size:19px;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600;white-space:nowrap}
+.rank{font-weight:700;color:var(--acc)}
+.pair,.addr{color:var(--mut);font-size:12px}
+.addr a{color:var(--acc);text-decoration:none}
+.score{font-weight:700;font-size:17px}
+.bar{height:5px;background:#30363d;border-radius:3px;margin-top:4px;width:64px}
+.bar i{display:block;height:5px;background:var(--acc);border-radius:3px}
+.up{color:var(--green)}.down{color:var(--red)}.flat{color:var(--mut)}
+.flag{display:inline-block;background:#3d2b00;color:#f0b429;border-radius:4px;padding:1px 6px;font-size:12px;margin:1px 2px 1px 0}
+.noflag{color:var(--mut)}
+tr.row{cursor:pointer}tr.row:hover td{background:#1c2128}
+tr.detail{display:none}tr.detail.open{display:table-row}
+.factors{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.factor{font-size:13px}.factor b{color:var(--acc)}
+.freason{display:block;color:var(--mut);font-size:12px}
+.meta{margin-top:10px;color:var(--mut);font-size:12px}
+code{background:#0d1117;padding:1px 5px;border-radius:4px;font-size:12px}
+table.weights td:first-child{font-weight:600;white-space:nowrap}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;margin:10px 0;padding-left:38px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;text-align:center;line-height:24px;font-size:13px;font-weight:700}
+.note{background:#2d1a00;border:1px solid #7a4a00;color:#f0b429;border-radius:8px;padding:12px 14px;font-size:14px}
+footer{color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:28px;padding-top:14px}
+@media(max-width:760px){.factors{grid-template-columns:1fr}table{font-size:13px}th:nth-child(4),td:nth-child(4),th:nth-child(9),td:nth-child(9){display:none}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+<h1>Long Tail Radar <span>长尾异动雷达</span></h1>
+<p class="sub">Solana 长尾池子的异动扫描器：成交量、价格、买压、流动性、市值、新鲜度六因子打分，每一条分都有可审计的理由。雷达，不是投资建议；它不交易，不碰钱包和私钥。</p>
+<span class="badge">数据时间 <b>2026-12-07T03:41:27+00:00</b> · 本轮扫描 <b>80</b> 个池子 · Top 10</span>
+</header>
+
+<div class="card">
+<h2>📊 Top 10 异动榜</h2>
+<table>
+<tr><th>#</th><th>代币 / 池子</th><th>总分 /100</th><th>价格</th><th>1h</th><th>24h</th><th>市值</th><th>流动性</th><th>24h 成交量</th><th>风险旗标</th></tr>
+<tr class="row" data-i="1">
+  <td class="rank">1</td>
+  <td><b>BITCOINER</b><div class="pair">BITCOINER / WBTC</div>
+      <div class="addr"><a href="https://solscan.io/account/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn" target="_blank" rel="noopener">GjEKrkpqLE…</a></div></td>
+  <td><span class="score">85.9</span><div class="bar"><i style="width:85.91%"></i></div></td>
+  <td>$5.25e-04</td>
+  <td><span class="up">+37.4%</span></td>
+  <td><span class="up">+1091.2%</span></td>
+  <td>—</td>
+  <td>$67.1K</td>
+  <td>$3.09M</td>
+  <td><span class="noflag">—</span></td>
+</tr>
+<tr class="detail" id="d1"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>25.00</b>/25</span><span class="freason">1h volume pace is 2.15x the 24h average; 24h turnover is 45.97x pool liquidity</span></div><div class="factor"><span>价格动量 <b>20.00</b>/20</span><span class="freason">price change h1 +37.4%, h6 +1091.2%, h24 +1091.2% (weighted momentum +564.3)</span></div><div class="factor"><span>买入压力 <b>11.91</b>/20</span><span class="freason">last hour: 4225 buys vs 2310 sells (65% buys), 1462 buyers vs 1044 sellers</span></div><div class="factor"><span>流动性安全 <b>9.00</b>/15</span><span class="freason">pool liquidity (reserve) is $67,130</span></div><div class="factor"><span>长尾适配 <b>10.00</b>/10</span><span class="freason">market cap $521,529 (FDV $521,529)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 2.6 hours old</span></div></div>
+  <div class="meta">池地址 <code>GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn</code> · 创建时间 2026-12-07T01:03:45Z · 来源 trending</div>
+</td></tr><tr class="row" data-i="2">
+  <td class="rank">2</td>
+  <td><b>e</b><div class="pair">e/dec / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/36R2rth7cbyaRaMPVoewSZueLU4A3AZBEF46fqWVMEA4" target="_blank" rel="noopener">36R2rth7cb…</a></div></td>
+  <td><span class="score">73.3</span><div class="bar"><i style="width:73.27%"></i></div></td>
+  <td>$8.18e-06</td>
+  <td><span class="up">+180.4%</span></td>
+  <td><span class="up">+180.4%</span></td>
+  <td>—</td>
+  <td>$3.0K</td>
+  <td>$10.1K</td>
+  <td><span class="flag" title="thin_liquidity: reserve under $10k, easy to move or rug">⚠️ thin_liquidity</span><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d2"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>23.31</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 3.32x pool liquidity</span></div><div class="factor"><span>价格动量 <b>20.00</b>/20</span><span class="freason">price change h1 +180.4%, h6 +180.4%, h24 +180.4% (weighted momentum +180.4)</span></div><div class="factor"><span>买入压力 <b>13.96</b>/20</span><span class="freason">last hour: 267 buys vs 131 sells (67% buys), 194 buyers vs 99 sellers</span></div><div class="factor"><span>流动性安全 <b>3.00</b>/15</span><span class="freason">pool liquidity (reserve) is $3,028</span></div><div class="factor"><span>长尾适配 <b>3.00</b>/10</span><span class="freason">market cap $6,402 (FDV $6,402)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>36R2rth7cbyaRaMPVoewSZueLU4A3AZBEF46fqWVMEA4</code> · 创建时间 2026-12-07T03:39:48Z · 来源 new</div>
+</td></tr><tr class="row" data-i="3">
+  <td class="rank">3</td>
+  <td><b>e</b><div class="pair">e/dec / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/9kfngydXxRNSzYrHwcTEpC78xVXSefEhpvyrnf7LLqZg" target="_blank" rel="noopener">9kfngydXxR…</a></div></td>
+  <td><span class="score">71.0</span><div class="bar"><i style="width:71.02%"></i></div></td>
+  <td>$1.22e-05</td>
+  <td><span class="flat">+0.0%</span></td>
+  <td><span class="flat">+0.0%</span></td>
+  <td>—</td>
+  <td>$1</td>
+  <td>$1</td>
+  <td><span class="flag" title="thin_liquidity: reserve under $10k, easy to move or rug">⚠️ thin_liquidity</span><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d3"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>18.02</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 1.21x pool liquidity</span></div><div class="factor"><span>价格动量 <b>10.00</b>/20</span><span class="freason">price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)</span></div><div class="factor"><span>买入压力 <b>20.00</b>/20</span><span class="freason">last hour: 5 buys vs 0 sells (100% buys), 5 buyers vs 0 sellers</span></div><div class="factor"><span>流动性安全 <b>3.00</b>/15</span><span class="freason">pool liquidity (reserve) is $1</span></div><div class="factor"><span>长尾适配 <b>10.00</b>/10</span><span class="freason">market cap $57,871 (FDV $57,871)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>9kfngydXxRNSzYrHwcTEpC78xVXSefEhpvyrnf7LLqZg</code> · 创建时间 2026-12-07T03:40:56Z · 来源 new</div>
+</td></tr><tr class="row" data-i="4">
+  <td class="rank">4</td>
+  <td><b>e</b><div class="pair">e/dec / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/nxL3HWZuYRtE5Rd2WXUngbn2gyQJV1YRe7PxD1TBRfi" target="_blank" rel="noopener">nxL3HWZuYR…</a></div></td>
+  <td><span class="score">69.7</span><div class="bar"><i style="width:69.69%"></i></div></td>
+  <td>$9.98e-06</td>
+  <td><span class="up">+346.4%</span></td>
+  <td><span class="up">+346.4%</span></td>
+  <td>—</td>
+  <td>$3.6K</td>
+  <td>$9.4K</td>
+  <td><span class="flag" title="thin_liquidity: reserve under $10k, easy to move or rug">⚠️ thin_liquidity</span><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d4"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>21.60</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 2.64x pool liquidity</span></div><div class="factor"><span>价格动量 <b>20.00</b>/20</span><span class="freason">price change h1 +346.4%, h6 +346.4%, h24 +346.4% (weighted momentum +346.4)</span></div><div class="factor"><span>买入压力 <b>12.09</b>/20</span><span class="freason">last hour: 179 buys vs 104 sells (63% buys), 116 buyers vs 73 sellers</span></div><div class="factor"><span>流动性安全 <b>3.00</b>/15</span><span class="freason">pool liquidity (reserve) is $3,563</span></div><div class="factor"><span>长尾适配 <b>3.00</b>/10</span><span class="freason">market cap $9,933 (FDV $9,933)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>nxL3HWZuYRtE5Rd2WXUngbn2gyQJV1YRe7PxD1TBRfi</code> · 创建时间 2026-12-07T03:40:00Z · 来源 new</div>
+</td></tr><tr class="row" data-i="5">
+  <td class="rank">5</td>
+  <td><b>PIKA</b><div class="pair">PIKA / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/3ieuVGivBnNtXXPqPi81h4fodHJXFVMegZPC9qprfE2z" target="_blank" rel="noopener">3ieuVGivBn…</a></div></td>
+  <td><span class="score">69.2</span><div class="bar"><i style="width:69.18%"></i></div></td>
+  <td>$7.70e-06</td>
+  <td><span class="up">+23.2%</span></td>
+  <td><span class="up">+23.2%</span></td>
+  <td>—</td>
+  <td>$3.0K</td>
+  <td>$75</td>
+  <td><span class="flag" title="thin_liquidity: reserve under $10k, easy to move or rug">⚠️ thin_liquidity</span><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d5"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>15.06</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 0.02x pool liquidity</span></div><div class="factor"><span>价格动量 <b>18.12</b>/20</span><span class="freason">price change h1 +23.2%, h6 +23.2%, h24 +23.2% (weighted momentum +23.2)</span></div><div class="factor"><span>买入压力 <b>20.00</b>/20</span><span class="freason">last hour: 4 buys vs 0 sells (100% buys), 2 buyers vs 0 sellers</span></div><div class="factor"><span>流动性安全 <b>3.00</b>/15</span><span class="freason">pool liquidity (reserve) is $3,005</span></div><div class="factor"><span>长尾适配 <b>3.00</b>/10</span><span class="freason">market cap $4,355 (FDV $4,355)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>3ieuVGivBnNtXXPqPi81h4fodHJXFVMegZPC9qprfE2z</code> · 创建时间 2026-12-07T03:40:54Z · 来源 new</div>
+</td></tr><tr class="row" data-i="6">
+  <td class="rank">6</td>
+  <td><b>$SLJK</b><div class="pair">$SLJK / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/EEWVjTGgp1kSbxSMtYg4EjqUdEXc1m69nLqyX6S6Fha5" target="_blank" rel="noopener">EEWVjTGgp1…</a></div></td>
+  <td><span class="score">68.5</span><div class="bar"><i style="width:68.45%"></i></div></td>
+  <td>$2.77e-06</td>
+  <td><span class="up">+60.3%</span></td>
+  <td><span class="up">+60.3%</span></td>
+  <td>—</td>
+  <td>$2.2K</td>
+  <td>$48</td>
+  <td><span class="flag" title="thin_liquidity: reserve under $10k, easy to move or rug">⚠️ thin_liquidity</span><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d6"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>15.05</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 0.02x pool liquidity</span></div><div class="factor"><span>价格动量 <b>20.00</b>/20</span><span class="freason">price change h1 +60.3%, h6 +60.3%, h24 +60.3% (weighted momentum +60.3)</span></div><div class="factor"><span>买入压力 <b>17.40</b>/20</span><span class="freason">last hour: 4 buys vs 1 sells (80% buys), 2 buyers vs 1 sellers</span></div><div class="factor"><span>流动性安全 <b>3.00</b>/15</span><span class="freason">pool liquidity (reserve) is $2,185</span></div><div class="factor"><span>长尾适配 <b>3.00</b>/10</span><span class="freason">market cap $5,543 (FDV $5,543)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>EEWVjTGgp1kSbxSMtYg4EjqUdEXc1m69nLqyX6S6Fha5</code> · 创建时间 2026-12-07T03:39:49Z · 来源 new</div>
+</td></tr><tr class="row" data-i="7">
+  <td class="rank">7</td>
+  <td><b>BNUT</b><div class="pair">BNUT / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/8Vgq411j8wGRQzLyaTKkRaS5G7wsvgemiVnfqdMTpGnS" target="_blank" rel="noopener">8Vgq411j8w…</a></div></td>
+  <td><span class="score">67.0</span><div class="bar"><i style="width:67.03%"></i></div></td>
+  <td>$3.11e-09</td>
+  <td><span class="up">+28.9%</span></td>
+  <td><span class="up">+28.9%</span></td>
+  <td>—</td>
+  <td>$71</td>
+  <td>$0</td>
+  <td><span class="flag" title="thin_liquidity: reserve under $10k, easy to move or rug">⚠️ thin_liquidity</span><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d7"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>15.00</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity</span></div><div class="factor"><span>价格动量 <b>20.00</b>/20</span><span class="freason">price change h1 +28.9%, h6 +28.9%, h24 +28.9% (weighted momentum +28.9)</span></div><div class="factor"><span>买入压力 <b>16.03</b>/20</span><span class="freason">last hour: 5 buys vs 2 sells (71% buys), 5 buyers vs 2 sellers</span></div><div class="factor"><span>流动性安全 <b>3.00</b>/15</span><span class="freason">pool liquidity (reserve) is $71</span></div><div class="factor"><span>长尾适配 <b>3.00</b>/10</span><span class="freason">market cap $3 (FDV $3)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>8Vgq411j8wGRQzLyaTKkRaS5G7wsvgemiVnfqdMTpGnS</code> · 创建时间 2026-12-07T03:41:00Z · 来源 new</div>
+</td></tr><tr class="row" data-i="8">
+  <td class="rank">8</td>
+  <td><b>Christmas</b><div class="pair">Christmas / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/4ML1GVN3uzNqcFaQ7o63D8j93Bu3Wx7h1tvyCEFURfC3" target="_blank" rel="noopener">4ML1GVN3uz…</a></div></td>
+  <td><span class="score">67.0</span><div class="bar"><i style="width:67.01%"></i></div></td>
+  <td>$1.34e-05</td>
+  <td><span class="up">+0.0%</span></td>
+  <td><span class="up">+0.0%</span></td>
+  <td>—</td>
+  <td>$25.4K</td>
+  <td>$0</td>
+  <td><span class="flag" title="brand_new_pool: less than 1 hour old, no track record">⚠️ brand_new_pool</span></td>
+</tr>
+<tr class="detail" id="d8"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>15.00</b>/25</span><span class="freason">1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity</span></div><div class="factor"><span>价格动量 <b>10.01</b>/20</span><span class="freason">price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)</span></div><div class="factor"><span>买入压力 <b>20.00</b>/20</span><span class="freason">last hour: 4 buys vs 0 sells (100% buys), 4 buyers vs 0 sellers</span></div><div class="factor"><span>流动性安全 <b>6.00</b>/15</span><span class="freason">pool liquidity (reserve) is $25,366</span></div><div class="factor"><span>长尾适配 <b>6.00</b>/10</span><span class="freason">market cap $13,071 (FDV $13,071)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 0.0 hours old</span></div></div>
+  <div class="meta">池地址 <code>4ML1GVN3uzNqcFaQ7o63D8j93Bu3Wx7h1tvyCEFURfC3</code> · 创建时间 2026-12-07T03:40:49Z · 来源 new</div>
+</td></tr><tr class="row" data-i="9">
+  <td class="rank">9</td>
+  <td><b>QI</b><div class="pair">QI / SOL</div>
+      <div class="addr"><a href="https://solscan.io/account/cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn" target="_blank" rel="noopener">cb4GFRgEit…</a></div></td>
+  <td><span class="score">66.5</span><div class="bar"><i style="width:66.45%"></i></div></td>
+  <td>$9.52e-04</td>
+  <td><span class="down">-8.5%</span></td>
+  <td><span class="up">+43.2%</span></td>
+  <td>$907.0K</td>
+  <td>$107.5K</td>
+  <td>$503.7K</td>
+  <td><span class="noflag">—</span></td>
+</tr>
+<tr class="detail" id="d9"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>17.25</b>/25</span><span class="freason">1h volume pace is 1.22x the 24h average; 24h turnover is 4.69x pool liquidity</span></div><div class="factor"><span>价格动量 <b>11.96</b>/20</span><span class="freason">price change h1 -8.5%, h6 +4.0%, h24 +43.2% (weighted momentum +5.6)</span></div><div class="factor"><span>买入压力 <b>11.24</b>/20</span><span class="freason">last hour: 277 buys vs 181 sells (60% buys), 194 buyers vs 126 sellers</span></div><div class="factor"><span>流动性安全 <b>12.00</b>/15</span><span class="freason">pool liquidity (reserve) is $107,493</span></div><div class="factor"><span>长尾适配 <b>10.00</b>/10</span><span class="freason">market cap $906,999 (FDV $906,999)</span></div><div class="factor"><span>新鲜度 <b>4.00</b>/10</span><span class="freason">pool is 59 days old</span></div></div>
+  <div class="meta">池地址 <code>cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn</code> · 创建时间 2026-10-09T04:48:07Z · 来源 trending</div>
+</td></tr><tr class="row" data-i="10">
+  <td class="rank">10</td>
+  <td><b>Blip</b><div class="pair">Blip / WBTC</div>
+      <div class="addr"><a href="https://solscan.io/account/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c" target="_blank" rel="noopener">2SsqUyn6b5…</a></div></td>
+  <td><span class="score">66.0</span><div class="bar"><i style="width:65.97%"></i></div></td>
+  <td>$3.07e-04</td>
+  <td><span class="up">+5.7%</span></td>
+  <td><span class="up">+688.3%</span></td>
+  <td>—</td>
+  <td>$50.4K</td>
+  <td>$2.76M</td>
+  <td><span class="noflag">—</span></td>
+</tr>
+<tr class="detail" id="d10"><td colspan="10">
+  <div class="factors"><div class="factor"><span>成交量动量 <b>10.00</b>/25</span><span class="freason">1h volume pace is 0.26x the 24h average; 24h turnover is 54.75x pool liquidity</span></div><div class="factor"><span>价格动量 <b>20.00</b>/20</span><span class="freason">price change h1 +5.7%, h6 -26.3%, h24 +688.3% (weighted momentum +132.6)</span></div><div class="factor"><span>买入压力 <b>6.97</b>/20</span><span class="freason">last hour: 316 buys vs 291 sells (52% buys), 211 buyers vs 219 sellers</span></div><div class="factor"><span>流动性安全 <b>9.00</b>/15</span><span class="freason">pool liquidity (reserve) is $50,411</span></div><div class="factor"><span>长尾适配 <b>10.00</b>/10</span><span class="freason">market cap $306,627 (FDV $306,627)</span></div><div class="factor"><span>新鲜度 <b>10.00</b>/10</span><span class="freason">pool is 15.2 hours old</span></div></div>
+  <div class="meta">池地址 <code>2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c</code> · 创建时间 2026-12-06T12:26:44Z · 来源 trending</div>
+</td></tr>
+</table>
+<p style="color:var(--mut);font-size:13px">点一行展开六因子分项与池地址。池地址可粘到 Solscan 独立核查。</p>
+</div>
+
+<div class="card">
+<h2>🧮 打分机制（0–100）</h2>
+<table class="weights">
+<tr><td>成交量动量</td><td>25</td><td>1 小时成交节奏 vs 24 小时均速，加上 24 小时换手率 vs 流动性</td></tr>
+<tr><td>价格动量</td><td>20</td><td>1h / 6h / 24h 加权涨跌幅</td></tr>
+<tr><td>买入压力</td><td>20</td><td>最近 1 小时买单 vs 卖单、买家 vs 卖家数量</td></tr>
+<tr><td>流动性安全</td><td>15</td><td>池子储备深度，越深越难被快速抽走</td></tr>
+<tr><td>长尾适配</td><td>10</td><td>市值区间——雷达盯小市值，不盯大盘币</td></tr>
+<tr><td>新鲜度</td><td>10</td><td>池子年龄，越新越受关注，旧池子逐渐淡出</td></tr>
+</table>
+<p style="color:var(--mut);font-size:13px">风险旗标不参与打分，只随分提示：<code>thin_liquidity</code>（流动性低于 $10k，易被操纵/跑路）、<code>sharp_dump</code>（急跌）、<code>distribution_pressure</code>（派发压力）、<code>brand_new_pool</code>（不到 1 小时，无历史记录）。完整审计日志见仓库 <code>output/decision_log.jsonl</code>。</p>
+</div>
+
+<div class="card">
+<h2>🤖 智能体间结算演示（x402 形态）</h2>
+<ol class="steps">
+<li>买方智能体请求 <code>GET /leaderboard?top=5</code>，服务器回 <b>HTTP 402 Payment Required</b>，附机器可读的付款要求（金额、资产、收款地址）。</li>
+<li>买方在本地测试账本上结算账单，带着 <code>X-PAYMENT</code> 付款证明重试。</li>
+<li>服务器核验证明（已结算、收款人对、金额足、未被使用过）→ <b>HTTP 200</b> 返回实时榜单数据。</li>
+<li>重复使用已兑付的证明会被 402 拒绝——一笔钱，一次调用。</li>
+</ol>
+<div class="note">⚠️ 这是测试网模拟演示：TEST-USDC 只存在于本地 JSON 账本，不涉及真钱、真链、钱包或私钥。没有被模拟的是协议形态本身——402 挑战、付款证明、核验、重放保护，与真实 x402 支付的流程一致。演示代码 <code>src/settlement_demo.py</code>，运行记录 <code>output/settlement_log.jsonl</code>。</div>
+</div>
+
+<div class="card">
+<h2>📡 数据来源</h2>
+<p>全部行情数据来自 <a href="https://www.coingecko.com/en/api" style="color:var(--acc)">CoinGecko Pro API</a>（Onchain）：<code>trending_pools</code> 与 <code>new_pools</code>，Solana 网络。榜单按扫描时刻快照生成，不会实时刷新；下一次扫描会覆盖更新。</p>
+<p style="color:var(--mut);font-size:13px">项目仓库：<a href="https://github.com/hengliu63-stack/long-tail-radar" style="color:var(--acc)">github.com/hengliu63-stack/long-tail-radar</a> · 参赛：Long Tail 黑客松（CoinGecko × Superteam，Trading &amp; Financial Markets 赛道）</p>
+</div>
+
+<footer>Long Tail Radar · 不是投资建议（Not financial advice）· 数据由 CoinGecko API 提供 · 页面生成时间 2026-12-07T03:41:27+00:00</footer>
+</div>
+<script>
+document.querySelectorAll('tr.row').forEach(r=>{
+  r.addEventListener('click',()=>{
+    document.getElementById('d'+r.dataset.i).classList.toggle('open');
+  });
+});
+</script>
+</body></html>
