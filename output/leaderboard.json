@@ -1,0 +1,5197 @@
+{
+  "run_at": "2026-12-08T09:59:28+00:00",
+  "network": "solana",
+  "pools_scored": 80,
+  "top": [
+    {
+      "pool_address": "iD7C5rqnC4gCEmauYXuJ2oiH1L2m36EqXu2WRTvgu5m",
+      "pair": "ASSETS / SOL",
+      "token": "ASSETS",
+      "score": 84.67,
+      "price_usd": "0.000081033600447605991461781018353248561514461292225489527789354646",
+      "market_cap_usd": null,
+      "fdv_usd": "83139.02756",
+      "reserve_usd": "15662.7715",
+      "volume_h24_usd": "49876.0936712704",
+      "price_change_h1_pct": "86.727",
+      "price_change_h24_pct": "86.727",
+      "pool_created_at": "2026-12-08T09:56:58Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 22.96,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 3.18x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +86.7%, h6 +86.7%, h24 +86.7% (weighted momentum +86.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 15.71,
+          "max": 20,
+          "reason": "last hour: 1063 buys vs 489 sells (68% buys), 504 buyers vs 107 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $15,663"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $83,139 (FDV $83,139)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2zxdJf35pxRRHWANdaV7qbi6xFpsw8cuN86oQzXFrKK8",
+      "pair": "MIM / SOL",
+      "token": "MIM",
+      "score": 84.51,
+      "price_usd": "0.000223268150196595973040546203818801561482816149310412023132780201",
+      "market_cap_usd": null,
+      "fdv_usd": "240766.184743641",
+      "reserve_usd": "33348.013",
+      "volume_h24_usd": "1234606.16908599",
+      "price_change_h1_pct": "101.968",
+      "price_change_h24_pct": "70.291",
+      "pool_created_at": "2026-12-08T05:05:28Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 18.51,
+          "max": 25,
+          "reason": "1h volume pace is 1.35x the 24h average; 24h turnover is 37.02x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +102.0%, h6 +70.3%, h24 +70.3% (weighted momentum +86.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 7838 buys vs 1363 sells (85% buys), 3208 buyers vs 402 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $33,348"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $240,766 (FDV $240,766)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 4.9 hours old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "6PwLyHtQQovFWHEcJG7hx7hbqbStm7jDSddX7nyfyfcq",
+      "pair": "TRIPANDA / SOL",
+      "token": "TRIPANDA",
+      "score": 78.98,
+      "price_usd": "0.0162730284493635349375221348996485129532928823068298901774646017",
+      "market_cap_usd": null,
+      "fdv_usd": "44704.6176",
+      "reserve_usd": "76583.5692",
+      "volume_h24_usd": "19826.907501616",
+      "price_change_h1_pct": "30.836",
+      "price_change_h24_pct": "30.836",
+      "pool_created_at": "2026-12-08T09:58:30Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.65,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.26x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +30.8%, h6 +30.8%, h24 +30.8% (weighted momentum +30.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 18.33,
+          "max": 20,
+          "reason": "last hour: 66 buys vs 18 sells (79% buys), 66 buyers vs 18 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $76,584"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $44,705 (FDV $44,705)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2eZ9Yc7Fhv7P2rMGKcDuLi7JyVC1c7aDnqj3ZJkNMPHU",
+      "pair": "ASSETS / SOL",
+      "token": "ASSETS",
+      "score": 78.17,
+      "price_usd": "0.000089745857155522651018536756977783035994029991404945871907249837",
+      "market_cap_usd": null,
+      "fdv_usd": "65566.30096",
+      "reserve_usd": "0.0902",
+      "volume_h24_usd": "0.05305818986",
+      "price_change_h1_pct": "31.995",
+      "price_change_h24_pct": "31.995",
+      "pool_created_at": "2026-12-08T09:56:58Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 16.47,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.59x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +32.0%, h6 +32.0%, h24 +32.0% (weighted momentum +32.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 18.7,
+          "max": 20,
+          "reason": "last hour: 8 buys vs 2 sells (80% buys), 6 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $0"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $65,566 (FDV $65,566)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "DRscDmjqbe9Y8owgTNqnvNfhgc3kfBQBhgG1vAmcLSBv",
+      "pair": "CALLOOOR / SOL",
+      "token": "CALLOOOR",
+      "score": 77.09,
+      "price_usd": "0.0000224756837134455816742579765970098547832999948620431815659967165",
+      "market_cap_usd": null,
+      "fdv_usd": "22475.68371",
+      "reserve_usd": "22197.7207",
+      "volume_h24_usd": "794.0509458603",
+      "price_change_h1_pct": "35.41",
+      "price_change_h24_pct": "35.41",
+      "pool_created_at": "2026-12-08T09:58:44Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.09,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.04x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +35.4%, h6 +35.4%, h24 +35.4% (weighted momentum +35.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 0 sells (100% buys), 4 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $22,198"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $22,476 (FDV $22,476)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2cwsUcnV1vibaqTSRCK1KFRoQhGHSdXHv4KL1rDsTbcX",
+      "pair": "TUNNEL / SOL",
+      "token": "TUNNEL",
+      "score": 74.67,
+      "price_usd": "0.00000000244023914885808123250869675527538770137009691595118853526989135",
+      "market_cap_usd": null,
+      "fdv_usd": "2.217169127",
+      "reserve_usd": "4.893",
+      "volume_h24_usd": "14.8220808975",
+      "price_change_h1_pct": "3278.374",
+      "price_change_h24_pct": "3278.374",
+      "pool_created_at": "2026-12-08T09:59:08Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 22.57,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 3.03x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +3278.4%, h6 +3278.4%, h24 +3278.4% (weighted momentum +3278.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 16.1,
+          "max": 20,
+          "reason": "last hour: 9 buys vs 3 sells (75% buys), 6 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $5"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2 (FDV $2)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "HqkCKaG115C8STwLpZ9DgvkhmJjwfEEvZUfnyUM1aHx1",
+      "pair": "STRN / SOL",
+      "token": "STRN",
+      "score": 74.06,
+      "price_usd": "0.000062200601605919663351534258094279797114861835149892101807333317",
+      "market_cap_usd": null,
+      "fdv_usd": "62743.80115",
+      "reserve_usd": "91852.3859",
+      "volume_h24_usd": "188473.259739626",
+      "price_change_h1_pct": "2.825",
+      "price_change_h24_pct": "2.825",
+      "pool_created_at": "2026-12-08T09:57:40Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 20.13,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 2.05x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.99,
+          "max": 20,
+          "reason": "price change h1 +2.8%, h6 +2.8%, h24 +2.8% (weighted momentum +2.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 13.94,
+          "max": 20,
+          "reason": "last hour: 261 buys vs 162 sells (62% buys), 103 buyers vs 11 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $91,852"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $62,744 (FDV $62,744)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c",
+      "pair": "PsyopAnime / SOL",
+      "token": "PsyopAnime",
+      "score": 70.91,
+      "price_usd": "0.000598421899371209238488506157790527653376745879121989216290351404",
+      "market_cap_usd": "598365.958179325",
+      "fdv_usd": "598365.792617369",
+      "reserve_usd": "127232.8812",
+      "volume_h24_usd": "752446.110679316",
+      "price_change_h1_pct": "-2.91",
+      "price_change_h24_pct": "88.929",
+      "pool_created_at": "2026-01-10T01:04:58Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.32x the 24h average; 24h turnover is 5.91x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 19.5,
+          "max": 20,
+          "reason": "price change h1 -2.9%, h6 +36.0%, h24 +88.9% (weighted momentum +27.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 17.41,
+          "max": 20,
+          "reason": "last hour: 107 buys vs 32 sells (77% buys), 64 buyers vs 26 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $127,233"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $598,366 (FDV $598,366)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 332 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "8KVn8wZwP8DsNSqRdN7qAMGSXaE5BrX2vDSXcAukAGD1",
+      "pair": "POPPY / SOL",
+      "token": "POPPY",
+      "score": 69.89,
+      "price_usd": "0.0000337853952224613585453415402265227710151563344743609053061432673",
+      "market_cap_usd": null,
+      "fdv_usd": "34139.13106",
+      "reserve_usd": "31144.2506",
+      "volume_h24_usd": "563.5479136326",
+      "price_change_h1_pct": "14.105",
+      "price_change_h24_pct": "14.105",
+      "pool_created_at": "2026-12-08T09:58:46Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.05,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.02x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 14.94,
+          "max": 20,
+          "reason": "price change h1 +14.1%, h6 +14.1%, h24 +14.1% (weighted momentum +14.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 17.9,
+          "max": 20,
+          "reason": "last hour: 10 buys vs 3 sells (77% buys), 8 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $31,144"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $34,139 (FDV $34,139)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "pair": "STONK / SOL",
+      "token": "STONK",
+      "score": 69.47,
+      "price_usd": "0.0561311140216887292940701758641461417938070336",
+      "market_cap_usd": "42612960.3484898",
+      "fdv_usd": "42612710.9013231",
+      "reserve_usd": "938401.4273",
+      "volume_h24_usd": "1926386.40789478",
+      "price_change_h1_pct": "4.678",
+      "price_change_h24_pct": "15.035",
+      "pool_created_at": "2026-08-05T03:58:13Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.56,
+          "max": 25,
+          "reason": "1h volume pace is 1.54x the 24h average; 24h turnover is 2.05x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 12.91,
+          "max": 20,
+          "reason": "price change h1 +4.7%, h6 +9.8%, h24 +15.0% (weighted momentum +8.3)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 75 buys vs 11 sells (87% buys), 38 buyers vs 11 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $938,401"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $42,612,960 (FDV $42,612,711)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 125 days old"
+        }
+      ],
+      "risk_flags": []
+    }
+  ],
+  "all": [
+    {
+      "pool_address": "iD7C5rqnC4gCEmauYXuJ2oiH1L2m36EqXu2WRTvgu5m",
+      "pair": "ASSETS / SOL",
+      "token": "ASSETS",
+      "score": 84.67,
+      "price_usd": "0.000081033600447605991461781018353248561514461292225489527789354646",
+      "market_cap_usd": null,
+      "fdv_usd": "83139.02756",
+      "reserve_usd": "15662.7715",
+      "volume_h24_usd": "49876.0936712704",
+      "price_change_h1_pct": "86.727",
+      "price_change_h24_pct": "86.727",
+      "pool_created_at": "2026-12-08T09:56:58Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 22.96,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 3.18x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +86.7%, h6 +86.7%, h24 +86.7% (weighted momentum +86.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 15.71,
+          "max": 20,
+          "reason": "last hour: 1063 buys vs 489 sells (68% buys), 504 buyers vs 107 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $15,663"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $83,139 (FDV $83,139)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2zxdJf35pxRRHWANdaV7qbi6xFpsw8cuN86oQzXFrKK8",
+      "pair": "MIM / SOL",
+      "token": "MIM",
+      "score": 84.51,
+      "price_usd": "0.000223268150196595973040546203818801561482816149310412023132780201",
+      "market_cap_usd": null,
+      "fdv_usd": "240766.184743641",
+      "reserve_usd": "33348.013",
+      "volume_h24_usd": "1234606.16908599",
+      "price_change_h1_pct": "101.968",
+      "price_change_h24_pct": "70.291",
+      "pool_created_at": "2026-12-08T05:05:28Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 18.51,
+          "max": 25,
+          "reason": "1h volume pace is 1.35x the 24h average; 24h turnover is 37.02x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +102.0%, h6 +70.3%, h24 +70.3% (weighted momentum +86.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 7838 buys vs 1363 sells (85% buys), 3208 buyers vs 402 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $33,348"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $240,766 (FDV $240,766)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 4.9 hours old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "6PwLyHtQQovFWHEcJG7hx7hbqbStm7jDSddX7nyfyfcq",
+      "pair": "TRIPANDA / SOL",
+      "token": "TRIPANDA",
+      "score": 78.98,
+      "price_usd": "0.0162730284493635349375221348996485129532928823068298901774646017",
+      "market_cap_usd": null,
+      "fdv_usd": "44704.6176",
+      "reserve_usd": "76583.5692",
+      "volume_h24_usd": "19826.907501616",
+      "price_change_h1_pct": "30.836",
+      "price_change_h24_pct": "30.836",
+      "pool_created_at": "2026-12-08T09:58:30Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.65,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.26x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +30.8%, h6 +30.8%, h24 +30.8% (weighted momentum +30.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 18.33,
+          "max": 20,
+          "reason": "last hour: 66 buys vs 18 sells (79% buys), 66 buyers vs 18 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $76,584"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $44,705 (FDV $44,705)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2eZ9Yc7Fhv7P2rMGKcDuLi7JyVC1c7aDnqj3ZJkNMPHU",
+      "pair": "ASSETS / SOL",
+      "token": "ASSETS",
+      "score": 78.17,
+      "price_usd": "0.000089745857155522651018536756977783035994029991404945871907249837",
+      "market_cap_usd": null,
+      "fdv_usd": "65566.30096",
+      "reserve_usd": "0.0902",
+      "volume_h24_usd": "0.05305818986",
+      "price_change_h1_pct": "31.995",
+      "price_change_h24_pct": "31.995",
+      "pool_created_at": "2026-12-08T09:56:58Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 16.47,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.59x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +32.0%, h6 +32.0%, h24 +32.0% (weighted momentum +32.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 18.7,
+          "max": 20,
+          "reason": "last hour: 8 buys vs 2 sells (80% buys), 6 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $0"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $65,566 (FDV $65,566)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "DRscDmjqbe9Y8owgTNqnvNfhgc3kfBQBhgG1vAmcLSBv",
+      "pair": "CALLOOOR / SOL",
+      "token": "CALLOOOR",
+      "score": 77.09,
+      "price_usd": "0.0000224756837134455816742579765970098547832999948620431815659967165",
+      "market_cap_usd": null,
+      "fdv_usd": "22475.68371",
+      "reserve_usd": "22197.7207",
+      "volume_h24_usd": "794.0509458603",
+      "price_change_h1_pct": "35.41",
+      "price_change_h24_pct": "35.41",
+      "pool_created_at": "2026-12-08T09:58:44Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.09,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.04x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +35.4%, h6 +35.4%, h24 +35.4% (weighted momentum +35.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 0 sells (100% buys), 4 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $22,198"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $22,476 (FDV $22,476)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2cwsUcnV1vibaqTSRCK1KFRoQhGHSdXHv4KL1rDsTbcX",
+      "pair": "TUNNEL / SOL",
+      "token": "TUNNEL",
+      "score": 74.67,
+      "price_usd": "0.00000000244023914885808123250869675527538770137009691595118853526989135",
+      "market_cap_usd": null,
+      "fdv_usd": "2.217169127",
+      "reserve_usd": "4.893",
+      "volume_h24_usd": "14.8220808975",
+      "price_change_h1_pct": "3278.374",
+      "price_change_h24_pct": "3278.374",
+      "pool_created_at": "2026-12-08T09:59:08Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 22.57,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 3.03x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +3278.4%, h6 +3278.4%, h24 +3278.4% (weighted momentum +3278.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 16.1,
+          "max": 20,
+          "reason": "last hour: 9 buys vs 3 sells (75% buys), 6 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $5"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2 (FDV $2)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "HqkCKaG115C8STwLpZ9DgvkhmJjwfEEvZUfnyUM1aHx1",
+      "pair": "STRN / SOL",
+      "token": "STRN",
+      "score": 74.06,
+      "price_usd": "0.000062200601605919663351534258094279797114861835149892101807333317",
+      "market_cap_usd": null,
+      "fdv_usd": "62743.80115",
+      "reserve_usd": "91852.3859",
+      "volume_h24_usd": "188473.259739626",
+      "price_change_h1_pct": "2.825",
+      "price_change_h24_pct": "2.825",
+      "pool_created_at": "2026-12-08T09:57:40Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 20.13,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 2.05x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.99,
+          "max": 20,
+          "reason": "price change h1 +2.8%, h6 +2.8%, h24 +2.8% (weighted momentum +2.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 13.94,
+          "max": 20,
+          "reason": "last hour: 261 buys vs 162 sells (62% buys), 103 buyers vs 11 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $91,852"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $62,744 (FDV $62,744)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c",
+      "pair": "PsyopAnime / SOL",
+      "token": "PsyopAnime",
+      "score": 70.91,
+      "price_usd": "0.000598421899371209238488506157790527653376745879121989216290351404",
+      "market_cap_usd": "598365.958179325",
+      "fdv_usd": "598365.792617369",
+      "reserve_usd": "127232.8812",
+      "volume_h24_usd": "752446.110679316",
+      "price_change_h1_pct": "-2.91",
+      "price_change_h24_pct": "88.929",
+      "pool_created_at": "2026-01-10T01:04:58Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.32x the 24h average; 24h turnover is 5.91x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 19.5,
+          "max": 20,
+          "reason": "price change h1 -2.9%, h6 +36.0%, h24 +88.9% (weighted momentum +27.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 17.41,
+          "max": 20,
+          "reason": "last hour: 107 buys vs 32 sells (77% buys), 64 buyers vs 26 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $127,233"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $598,366 (FDV $598,366)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 332 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "8KVn8wZwP8DsNSqRdN7qAMGSXaE5BrX2vDSXcAukAGD1",
+      "pair": "POPPY / SOL",
+      "token": "POPPY",
+      "score": 69.89,
+      "price_usd": "0.0000337853952224613585453415402265227710151563344743609053061432673",
+      "market_cap_usd": null,
+      "fdv_usd": "34139.13106",
+      "reserve_usd": "31144.2506",
+      "volume_h24_usd": "563.5479136326",
+      "price_change_h1_pct": "14.105",
+      "price_change_h24_pct": "14.105",
+      "pool_created_at": "2026-12-08T09:58:46Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.05,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.02x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 14.94,
+          "max": 20,
+          "reason": "price change h1 +14.1%, h6 +14.1%, h24 +14.1% (weighted momentum +14.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 17.9,
+          "max": 20,
+          "reason": "last hour: 10 buys vs 3 sells (77% buys), 8 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $31,144"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $34,139 (FDV $34,139)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "pair": "STONK / SOL",
+      "token": "STONK",
+      "score": 69.47,
+      "price_usd": "0.0561311140216887292940701758641461417938070336",
+      "market_cap_usd": "42612960.3484898",
+      "fdv_usd": "42612710.9013231",
+      "reserve_usd": "938401.4273",
+      "volume_h24_usd": "1926386.40789478",
+      "price_change_h1_pct": "4.678",
+      "price_change_h24_pct": "15.035",
+      "pool_created_at": "2026-08-05T03:58:13Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.56,
+          "max": 25,
+          "reason": "1h volume pace is 1.54x the 24h average; 24h turnover is 2.05x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 12.91,
+          "max": 20,
+          "reason": "price change h1 +4.7%, h6 +9.8%, h24 +15.0% (weighted momentum +8.3)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 75 buys vs 11 sells (87% buys), 38 buyers vs 11 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $938,401"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $42,612,960 (FDV $42,612,711)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 125 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "HMLhGBeUjvYhxYN6T5CakkBFdJ76XBYpYofDj7m47e9k",
+      "pair": "FIREGOAT / SOL",
+      "token": "FIREGOAT",
+      "score": 69.14,
+      "price_usd": "0.00010682147078583951499673276135490116772654984228493833468765442",
+      "market_cap_usd": null,
+      "fdv_usd": "72246.81445",
+      "reserve_usd": "2040.0788",
+      "volume_h24_usd": "840.909325119",
+      "price_change_h1_pct": "140.195",
+      "price_change_h24_pct": "140.195",
+      "pool_created_at": "2026-12-08T09:58:34Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 16.03,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.41x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +140.2%, h6 +140.2%, h24 +140.2% (weighted momentum +140.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 10.11,
+          "max": 20,
+          "reason": "last hour: 28 buys vs 20 sells (58% buys), 27 buyers vs 20 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,040"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $72,247 (FDV $72,247)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "EPhEes3q4qJUoPr5AU4ou4iT4RN16Za9Y8JdZHbQx96S",
+      "pair": "FMUSK / SOL",
+      "token": "FMUSK",
+      "score": 68.98,
+      "price_usd": "0.0000106407754787612247877422889010323878427033086447846165421030269",
+      "market_cap_usd": null,
+      "fdv_usd": "10560.7863605608",
+      "reserve_usd": "20547.7412",
+      "volume_h24_usd": "680.2565290407",
+      "price_change_h1_pct": "5.438",
+      "price_change_h24_pct": "5.438",
+      "pool_created_at": "2026-12-08T09:58:38Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.08,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.03x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 11.9,
+          "max": 20,
+          "reason": "price change h1 +5.4%, h6 +5.4%, h24 +5.4% (weighted momentum +5.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 121 buys vs 11 sells (92% buys), 120 buyers vs 9 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $20,548"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $10,561 (FDV $10,561)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "mMGhRushrCivgjj7gS6sFvrCCtcqnmwKjAJiesXPC6L",
+      "pair": "$AURA / SOL",
+      "token": "$AURA",
+      "score": 68.72,
+      "price_usd": "0.0000036512147603363143579424773399549076096740023068728343299391238",
+      "market_cap_usd": null,
+      "fdv_usd": "5782.766476",
+      "reserve_usd": "2284.8702",
+      "volume_h24_usd": "36.0082081689",
+      "price_change_h1_pct": "116.406",
+      "price_change_h24_pct": "116.406",
+      "pool_created_at": "2026-12-08T09:58:52Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.04,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.02x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +116.4%, h6 +116.4%, h24 +116.4% (weighted momentum +116.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 17.68,
+          "max": 20,
+          "reason": "last hour: 7 buys vs 2 sells (78% buys), 5 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,285"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $5,783 (FDV $5,783)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "CgYmPMpgDRDC3UfjJcZHNAYaBAWetL5XGkU7vveRZ9rA",
+      "pair": "\u9f20\u9f20\u732b / SOL",
+      "token": "\u9f20\u9f20\u732b",
+      "score": 66.95,
+      "price_usd": "0.00000340883349308468071370934420007435636050501624377941746209169363",
+      "market_cap_usd": null,
+      "fdv_usd": "2908.64768",
+      "reserve_usd": "2104.993",
+      "volume_h24_usd": "1325.5137467019",
+      "price_change_h1_pct": "27.165",
+      "price_change_h24_pct": "27.165",
+      "pool_created_at": "2026-12-08T09:58:37Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 16.57,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.63x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 19.51,
+          "max": 20,
+          "reason": "price change h1 +27.2%, h6 +27.2%, h24 +27.2% (weighted momentum +27.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 14.87,
+          "max": 20,
+          "reason": "last hour: 28 buys vs 14 sells (67% buys), 23 buyers vs 9 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,105"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,909 (FDV $2,909)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "J8S9miw7b78bCoHHhNso1eSSQFZ7ymj5VFpt75jzLMij",
+      "pair": "TUNNEL / SOL",
+      "token": "TUNNEL",
+      "score": 65.51,
+      "price_usd": "0.000011501605617580085517691740618835024900865066170890149822170053",
+      "market_cap_usd": null,
+      "fdv_usd": "11501.60562",
+      "reserve_usd": "0.0",
+      "volume_h24_usd": "9684.0153503892",
+      "price_change_h1_pct": "309.977",
+      "price_change_h24_pct": "309.977",
+      "pool_created_at": "2026-12-08T09:58:29Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +310.0%, h6 +310.0%, h24 +310.0% (weighted momentum +310.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 14.51,
+          "max": 20,
+          "reason": "last hour: 95 buys vs 37 sells (72% buys), 51 buyers vs 31 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 0,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $0"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $11,502 (FDV $11,502)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+      "pair": "SANTAHAT / SOL",
+      "token": "SANTAHAT",
+      "score": 64.64,
+      "price_usd": "0.00019027351466037379478945420685528485265135229779654971676856336",
+      "market_cap_usd": null,
+      "fdv_usd": "188106.181575669",
+      "reserve_usd": "33561.1201",
+      "volume_h24_usd": "3083841.03183799",
+      "price_change_h1_pct": "5.031",
+      "price_change_h24_pct": "748.484",
+      "pool_created_at": "2026-12-07T17:16:30Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.05x the 24h average; 24h turnover is 91.89x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +5.0%, h6 +50.8%, h24 +748.5% (weighted momentum +167.5)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.64,
+          "max": 20,
+          "reason": "last hour: 173 buys vs 144 sells (55% buys), 110 buyers vs 91 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $33,561"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $188,106 (FDV $188,106)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 16.7 hours old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+      "pair": "LIANG / SOL",
+      "token": "LIANG",
+      "score": 64.03,
+      "price_usd": "0.00033925959588980459609670507257157417565023114856584605966058683",
+      "market_cap_usd": null,
+      "fdv_usd": "329123.278605372",
+      "reserve_usd": "42360.065",
+      "volume_h24_usd": "1308558.95149627",
+      "price_change_h1_pct": "-17.205",
+      "price_change_h24_pct": "153.237",
+      "pool_created_at": "2026-12-03T01:07:50Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 12.72,
+          "max": 25,
+          "reason": "1h volume pace is 0.77x the 24h average; 24h turnover is 30.89x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 -17.2%, h6 +136.9%, h24 +153.2% (weighted momentum +63.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 9.31,
+          "max": 20,
+          "reason": "last hour: 516 buys vs 390 sells (57% buys), 295 buyers vs 241 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $42,360"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $329,123 (FDV $329,123)"
+        },
+        {
+          "name": "freshness",
+          "points": 6,
+          "max": 10,
+          "reason": "pool is 5.4 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
+      "pair": "ballhog / SOL",
+      "token": "ballhog",
+      "score": 62.89,
+      "price_usd": "0.000082491180066410716562178861299980974840413472935852001049173225",
+      "market_cap_usd": null,
+      "fdv_usd": "80758.1077413862",
+      "reserve_usd": "19277.9006",
+      "volume_h24_usd": "1114180.87264377",
+      "price_change_h1_pct": "-6.074",
+      "price_change_h24_pct": "213.022",
+      "pool_created_at": "2026-12-08T01:38:38Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.16x the 24h average; 24h turnover is 57.80x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 -6.1%, h6 +7.5%, h24 +213.0% (weighted momentum +41.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.89,
+          "max": 20,
+          "reason": "last hour: 118 buys vs 112 sells (51% buys), 89 buyers vs 90 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $19,278"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $80,758 (FDV $80,758)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 8.3 hours old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "BqF73hKRczDcZsfRXVthbTgAL72YWF2xRVHiLURGwG9B",
+      "pair": "STH / SOL",
+      "token": "STH",
+      "score": 61.96,
+      "price_usd": "0.00000291851479534560499552759778687366273403071403360974490216411144",
+      "market_cap_usd": null,
+      "fdv_usd": "4461.655506",
+      "reserve_usd": "1684.8442",
+      "volume_h24_usd": "20.1838437933",
+      "price_change_h1_pct": "32.028",
+      "price_change_h24_pct": "32.028",
+      "pool_created_at": "2026-12-08T09:59:13Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.03,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.01x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +32.0%, h6 +32.0%, h24 +32.0% (weighted momentum +32.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 10.93,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 3 sells (67% buys), 2 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,685"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $4,462 (FDV $4,462)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "CKzQPMZTncugWKyGZbAYMDXFcUUgC3jtKsDzhYRpdKFP",
+      "pair": "DigAss / SOL",
+      "token": "DigAss",
+      "score": 61.01,
+      "price_usd": "0.0000016876655577138287196656932518967305449683291164311582439397896",
+      "market_cap_usd": null,
+      "fdv_usd": "1687.665558",
+      "reserve_usd": "1338.2134",
+      "volume_h24_usd": "4.969259925",
+      "price_change_h1_pct": "0",
+      "price_change_h24_pct": "0",
+      "pool_created_at": "2026-12-08T09:59:18Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.01,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.0,
+          "max": 20,
+          "reason": "price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 0 sells (100% buys), 1 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,338"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,688 (FDV $1,688)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "3bWxmFeCBD1v5a831BspwUok1G1MtLJo8kZ6MZquJfUu",
+      "pair": "EOTS / SOL",
+      "token": "EOTS",
+      "score": 61.01,
+      "price_usd": "0.00000168600369987802613169594151316067942202110305617911193554642688",
+      "market_cap_usd": null,
+      "fdv_usd": "1685.240247",
+      "reserve_usd": "1337.1687",
+      "volume_h24_usd": "3.5648353807",
+      "price_change_h1_pct": "0",
+      "price_change_h24_pct": "0",
+      "pool_created_at": "2026-12-08T09:58:35Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.01,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.0,
+          "max": 20,
+          "reason": "price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 0 sells (100% buys), 1 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,337"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,685 (FDV $1,685)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "A5UTR5C3CTSmANTF8C3TJ19Ccg7Xi15JoYKQuqyLwngS",
+      "pair": "$JUP2011 / SOL",
+      "token": "$JUP2011",
+      "score": 61.0,
+      "price_usd": "0.0000020346170296471402490425330716117265511854273800067749210766776",
+      "market_cap_usd": null,
+      "fdv_usd": "2033.003796",
+      "reserve_usd": "2028.0541",
+      "volume_h24_usd": "0.5954730529",
+      "price_change_h1_pct": "0",
+      "price_change_h24_pct": "0",
+      "pool_created_at": "2026-12-08T09:58:57Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.0,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.0,
+          "max": 20,
+          "reason": "price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 0 sells (100% buys), 1 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,028"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,033 (FDV $2,033)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "4jEtZkuruGfRCU7dCCBuBzNFisJYZh4kqLaqg4qSzeWt",
+      "pair": "SMUGCHAN / SOL",
+      "token": "SMUGCHAN",
+      "score": 61.0,
+      "price_usd": "0.0000016832172517043478935952438401316361079622261548067568181845012",
+      "market_cap_usd": null,
+      "fdv_usd": "1683.217252",
+      "reserve_usd": "1334.9466",
+      "volume_h24_usd": "0.9810118154",
+      "price_change_h1_pct": "0",
+      "price_change_h24_pct": "0",
+      "pool_created_at": "2026-12-08T09:57:54Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.0,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.0,
+          "max": 20,
+          "reason": "price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 0 sells (100% buys), 1 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,335"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,683 (FDV $1,683)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "7wmN84DA5wJSGu9TbuwRPXtiV7PqR374XeeCYP7uZWHv",
+      "pair": "\u9f20\u9f20\u732b / SOL",
+      "token": "\u9f20\u9f20\u732b",
+      "score": 60.71,
+      "price_usd": "0.00000189823195847584889519646528240522243787415968903325123734667067",
+      "market_cap_usd": null,
+      "fdv_usd": "2217.236601",
+      "reserve_usd": "1719.829",
+      "volume_h24_usd": "473.0173028153",
+      "price_change_h1_pct": "25.204",
+      "price_change_h24_pct": "25.204",
+      "pool_created_at": "2026-12-08T09:58:13Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.69,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.28x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 18.82,
+          "max": 20,
+          "reason": "price change h1 +25.2%, h6 +25.2%, h24 +25.2% (weighted momentum +25.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 10.2,
+          "max": 20,
+          "reason": "last hour: 7 buys vs 7 sells (50% buys), 7 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,720"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,217 (FDV $2,217)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "pair": "Poppy / SOL",
+      "token": "Poppy",
+      "score": 60.24,
+      "price_usd": "0.000237710471270217885776123863255592017543242648556004041215701324",
+      "market_cap_usd": null,
+      "fdv_usd": "228116.082110647",
+      "reserve_usd": "36868.1489",
+      "volume_h24_usd": "2507232.20675409",
+      "price_change_h1_pct": "24.53",
+      "price_change_h24_pct": "923.635",
+      "pool_created_at": "2026-12-07T15:25:48Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.19x the 24h average; 24h turnover is 68.01x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 +24.5%, h6 -23.0%, h24 +923.6% (weighted momentum +190.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 4.24,
+          "max": 20,
+          "reason": "last hour: 269 buys vs 327 sells (45% buys), 144 buyers vs 184 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $36,868"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $228,116 (FDV $228,116)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 18.6 hours old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd",
+      "pair": "BP / USDC",
+      "token": "BP",
+      "score": 60.14,
+      "price_usd": "0.62539095010719552134754873658816258039940767755874875792511632",
+      "market_cap_usd": "156346734.154707",
+      "fdv_usd": "625389946.712399",
+      "reserve_usd": "856472.6552",
+      "volume_h24_usd": "183776.251773536",
+      "price_change_h1_pct": "-0.504",
+      "price_change_h24_pct": "-5.308",
+      "pool_created_at": "2026-03-23T12:39:55Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 11.65,
+          "max": 25,
+          "reason": "1h volume pace is 1.61x the 24h average; 24h turnover is 0.21x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.49,
+          "max": 20,
+          "reason": "price change h1 -0.5%, h6 -0.5%, h24 -5.3% (weighted momentum -1.5)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 42 buys vs 6 sells (88% buys), 25 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $856,473"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 2,
+          "max": 10,
+          "reason": "market cap $156,346,734 (FDV $625,389,947)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 260 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "9c258KZJ3VNC1hpgNJoWubEMGFuKpkJfuCtkscL9PHut",
+      "pair": "MONY / SOL",
+      "token": "MONY",
+      "score": 59.26,
+      "price_usd": "0.00000091987730903577524598971928883437463476216202404447472633444281",
+      "market_cap_usd": null,
+      "fdv_usd": "3318.143456",
+      "reserve_usd": "759.4281",
+      "volume_h24_usd": "2819.9673090354",
+      "price_change_h1_pct": "-1.576",
+      "price_change_h24_pct": "-1.576",
+      "pool_created_at": "2026-12-08T09:57:34Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 24.28,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 3.71x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.45,
+          "max": 20,
+          "reason": "price change h1 -1.6%, h6 -1.6%, h24 -1.6% (weighted momentum -1.6)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 9.53,
+          "max": 20,
+          "reason": "last hour: 78 buys vs 59 sells (57% buys), 9 buyers vs 7 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $759"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $3,318 (FDV $3,318)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "pair": "CLAUDIA / SOL",
+      "token": "CLAUDIA",
+      "score": 58.61,
+      "price_usd": "0.0130210146717083759821074816966922127079856322827975304889276276",
+      "market_cap_usd": "12310972.8093496",
+      "fdv_usd": "12310972.8093496",
+      "reserve_usd": "527111.0633",
+      "volume_h24_usd": "1398331.99314219",
+      "price_change_h1_pct": "-4.234",
+      "price_change_h24_pct": "18.257",
+      "pool_created_at": "2026-10-07T01:44:30Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 17.68,
+          "max": 25,
+          "reason": "1h volume pace is 1.60x the 24h average; 24h turnover is 2.65x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 11.32,
+          "max": 20,
+          "reason": "price change h1 -4.2%, h6 +7.5%, h24 +18.3% (weighted momentum +3.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.61,
+          "max": 20,
+          "reason": "last hour: 382 buys vs 309 sells (55% buys), 205 buyers vs 178 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $527,111"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $12,310,973 (FDV $12,310,973)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 62 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "4Xwv7Rfy9Gz61URiqM8jyGKJPkZb79gAUXb88FMxh7zg",
+      "pair": "ASSETS / SOL",
+      "token": "ASSETS",
+      "score": 58.0,
+      "price_usd": "0.0000000001502705661717362278239794635344082729789592791274971782643283",
+      "market_cap_usd": null,
+      "fdv_usd": "0.1502705662",
+      "reserve_usd": "0.0",
+      "volume_h24_usd": "0.02997882806",
+      "price_change_h1_pct": "0",
+      "price_change_h24_pct": "0",
+      "pool_created_at": "2026-12-08T09:56:58Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.0,
+          "max": 20,
+          "reason": "price change h1 +0.0%, h6 +0.0%, h24 +0.0% (weighted momentum +0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 20,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 0 sells (100% buys), 1 buyers vs 0 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 0,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $0"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $0 (FDV $0)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "9drtoy13bfW4SRiosh2d6tc2EXboDGe1tYXuSx56NMPi",
+      "pair": "SUNDAY / SOL",
+      "token": "SUNDAY",
+      "score": 56.73,
+      "price_usd": "0.00000213626381436607521451441710436722432175073216340792217693435376",
+      "market_cap_usd": null,
+      "fdv_usd": "2145.575935",
+      "reserve_usd": "1702.081",
+      "volume_h24_usd": "439.3435965962",
+      "price_change_h1_pct": "2.279",
+      "price_change_h24_pct": "2.279",
+      "pool_created_at": "2026-12-08T09:59:12Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.65,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.26x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.8,
+          "max": 20,
+          "reason": "price change h1 +2.3%, h6 +2.3%, h24 +2.3% (weighted momentum +2.3)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 14.28,
+          "max": 20,
+          "reason": "last hour: 11 buys vs 6 sells (65% buys), 10 buyers vs 4 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,702"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,146 (FDV $2,146)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+      "pair": "AVA / SOL",
+      "token": "AVA",
+      "score": 56.68,
+      "price_usd": "0.0084995237117972918974460625733630876991575959",
+      "market_cap_usd": "8492636.70284169",
+      "fdv_usd": "8492636.70284169",
+      "reserve_usd": "996287.8889",
+      "volume_h24_usd": "1299592.77698152",
+      "price_change_h1_pct": "-2.503",
+      "price_change_h24_pct": "1.047",
+      "pool_created_at": "2024-11-13T19:03:45Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 13.54,
+          "max": 25,
+          "reason": "1h volume pace is 1.53x the 24h average; 24h turnover is 1.30x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.02,
+          "max": 20,
+          "reason": "price change h1 -2.5%, h6 +3.7%, h24 +1.0% (weighted momentum +0.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.12,
+          "max": 20,
+          "reason": "last hour: 429 buys vs 369 sells (54% buys), 53 buyers vs 47 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $996,288"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 8,
+          "max": 10,
+          "reason": "market cap $8,492,637 (FDV $8,492,637)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 755 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
+      "pair": "Pistacio / SOL",
+      "token": "Pistacio",
+      "score": 56.3,
+      "price_usd": "0.00012439444109752893868831626946670984436130517197251971500787144",
+      "market_cap_usd": "120963.331358756",
+      "fdv_usd": "120963.331358756",
+      "reserve_usd": "39883.985",
+      "volume_h24_usd": "919454.853141375",
+      "price_change_h1_pct": "-1.205",
+      "price_change_h24_pct": "198.557",
+      "pool_created_at": "2026-08-25T19:22:21Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.09x the 24h average; 24h turnover is 23.05x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 20,
+          "max": 20,
+          "reason": "price change h1 -1.2%, h6 -18.1%, h24 +198.6% (weighted momentum +33.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.3,
+          "max": 20,
+          "reason": "last hour: 51 buys vs 40 sells (56% buys), 35 buyers vs 34 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $39,884"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $120,963 (FDV $120,963)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 105 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
+      "pair": "MINT / SOL",
+      "token": "MINT",
+      "score": 55.34,
+      "price_usd": "0.0000513903662781497719595584339508007421970605937272010076678624099",
+      "market_cap_usd": "48148.2469317919",
+      "fdv_usd": "49006.9551870925",
+      "reserve_usd": "15014.7576",
+      "volume_h24_usd": "143764.426178842",
+      "price_change_h1_pct": "42.954",
+      "price_change_h24_pct": "-65.857",
+      "pool_created_at": "2026-12-06T10:56:45Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 13.69,
+          "max": 25,
+          "reason": "1h volume pace is 0.87x the 24h average; 24h turnover is 9.57x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 15.59,
+          "max": 20,
+          "reason": "price change h1 +43.0%, h6 +25.6%, h24 -65.9% (weighted momentum +16.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.06,
+          "max": 20,
+          "reason": "last hour: 59 buys vs 62 sells (49% buys), 41 buyers vs 43 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $15,015"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $48,148 (FDV $49,007)"
+        },
+        {
+          "name": "freshness",
+          "points": 8,
+          "max": 10,
+          "reason": "pool is 2.0 days old"
+        }
+      ],
+      "risk_flags": [
+        "sharp_dump: down more than 50% in 24h"
+      ]
+    },
+    {
+      "pool_address": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+      "pair": "QBTC / SOL",
+      "token": "QBTC",
+      "score": 53.96,
+      "price_usd": "0.000057177163913049053213138332568727751556668055220882708730786717",
+      "market_cap_usd": null,
+      "fdv_usd": "56410.7942607053",
+      "reserve_usd": "15254.1515",
+      "volume_h24_usd": "152607.964333919",
+      "price_change_h1_pct": "9.488",
+      "price_change_h24_pct": "-67.382",
+      "pool_created_at": "2026-12-06T16:47:42Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.11x the 24h average; 24h turnover is 10.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 7.29,
+          "max": 20,
+          "reason": "price change h1 +9.5%, h6 +3.3%, h24 -67.4% (weighted momentum -7.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 12.67,
+          "max": 20,
+          "reason": "last hour: 29 buys vs 17 sells (63% buys), 24 buyers vs 13 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $15,254"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $56,411 (FDV $56,411)"
+        },
+        {
+          "name": "freshness",
+          "points": 8,
+          "max": 10,
+          "reason": "pool is 1.7 days old"
+        }
+      ],
+      "risk_flags": [
+        "sharp_dump: down more than 50% in 24h"
+      ]
+    },
+    {
+      "pool_address": "ECtDSR58JydUCokjDSJNgGrveyGBr94TviQGzZxaQTyz",
+      "pair": "STC / SOL",
+      "token": "STC",
+      "score": 53.9,
+      "price_usd": "0.0000384861722380908662412989272447668435977192148703839817338165585",
+      "market_cap_usd": null,
+      "fdv_usd": "37347.6031",
+      "reserve_usd": "1352.5336",
+      "volume_h24_usd": "58.6889363983",
+      "price_change_h1_pct": "3.413",
+      "price_change_h24_pct": "3.413",
+      "pool_created_at": "2026-12-08T09:58:26Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.11,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.04x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 11.19,
+          "max": 20,
+          "reason": "price change h1 +3.4%, h6 +3.4%, h24 +3.4% (weighted momentum +3.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.6,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 5 sells (55% buys), 6 buyers vs 5 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,353"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $37,348 (FDV $37,348)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "8gnqSK2d965PkKJ1rqKtECn3f6dwd7VABD2fSTMAkYo4",
+      "pair": "PFP / SOL",
+      "token": "PFP",
+      "score": 53.49,
+      "price_usd": "0.0000175768935605752772211313189218262641181591733055622926471854244",
+      "market_cap_usd": null,
+      "fdv_usd": "17576.89356",
+      "reserve_usd": "0.0",
+      "volume_h24_usd": "1440.4418488801",
+      "price_change_h1_pct": "15.283",
+      "price_change_h24_pct": "15.283",
+      "pool_created_at": "2026-12-08T09:57:49Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 15.35,
+          "max": 20,
+          "reason": "price change h1 +15.3%, h6 +15.3%, h24 +15.3% (weighted momentum +15.3)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 7.14,
+          "max": 20,
+          "reason": "last hour: 162 buys vs 154 sells (51% buys), 89 buyers vs 85 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 0,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $0"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $17,577 (FDV $17,577)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "75DATripfmX6EGmRazeSg4hPKpYh2Up5UhuZbZA9Xy1N",
+      "pair": "emoney / SOL",
+      "token": "emoney",
+      "score": 53.37,
+      "price_usd": "0.0000017585666323332288009383575943792192099789715549166055364638988",
+      "market_cap_usd": null,
+      "fdv_usd": "1758.566632",
+      "reserve_usd": "1396.2039",
+      "volume_h24_usd": "47.9673970843",
+      "price_change_h1_pct": "2.374",
+      "price_change_h24_pct": "2.374",
+      "pool_created_at": "2026-12-08T09:57:29Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.09,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.03x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.83,
+          "max": 20,
+          "reason": "price change h1 +2.4%, h6 +2.4%, h24 +2.4% (weighted momentum +2.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 11.45,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 4 sells (60% buys), 5 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,396"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,759 (FDV $1,759)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "pair": "STONK / SOL",
+      "token": "STONK",
+      "score": 52.82,
+      "price_usd": "0.0558574888376318162007308476868323021658723516874495506686560929",
+      "market_cap_usd": "42311847.7153976",
+      "fdv_usd": "42311600.03088",
+      "reserve_usd": "463044.3549",
+      "volume_h24_usd": "1377846.27263123",
+      "price_change_h1_pct": "3.718",
+      "price_change_h24_pct": "12.585",
+      "pool_created_at": "2026-08-12T10:51:40Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 22.44,
+          "max": 25,
+          "reason": "1h volume pace is 2.05x the 24h average; 24h turnover is 2.98x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 12.38,
+          "max": 20,
+          "reason": "price change h1 +3.7%, h6 +8.1%, h24 +12.6% (weighted momentum +6.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 0,
+          "max": 20,
+          "reason": "last hour: 144 buys vs 857 sells (14% buys), 85 buyers vs 256 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $463,044"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $42,311,848 (FDV $42,311,600)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 118 days old"
+        }
+      ],
+      "risk_flags": [
+        "distribution_pressure: sells dominate the last hour"
+      ]
+    },
+    {
+      "pool_address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+      "pair": "SATINU / SOL",
+      "token": "SATINU",
+      "score": 52.43,
+      "price_usd": "0.0006637080747506200540080566082103896661511729769773187746033132",
+      "market_cap_usd": null,
+      "fdv_usd": "664581.926703647",
+      "reserve_usd": "57982.1138",
+      "volume_h24_usd": "2491358.11242888",
+      "price_change_h1_pct": "-25.912",
+      "price_change_h24_pct": "18.934",
+      "pool_created_at": "2026-12-07T04:47:44Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 12.1,
+          "max": 25,
+          "reason": "1h volume pace is 0.71x the 24h average; 24h turnover is 42.97x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -25.9%, h6 -73.4%, h24 +18.9% (weighted momentum -31.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 13.33,
+          "max": 20,
+          "reason": "last hour: 10702 buys vs 6831 sells (61% buys), 3142 buyers vs 1256 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $57,982"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $664,582 (FDV $664,582)"
+        },
+        {
+          "name": "freshness",
+          "points": 8,
+          "max": 10,
+          "reason": "pool is 1.2 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "9ZHdmLGz1L1woptTCzxTVKbx5ijm9sxc27fhz4xfYvhf",
+      "pair": "ASSETS / SOL",
+      "token": "ASSETS",
+      "score": 52.18,
+      "price_usd": "0.0000016854011165948424689391830282711803121473009234320630718385716",
+      "market_cap_usd": null,
+      "fdv_usd": "1685.401117",
+      "reserve_usd": "1336.1447",
+      "volume_h24_usd": "22.8613886446",
+      "price_change_h1_pct": "-0.013",
+      "price_change_h24_pct": "-0.013",
+      "pool_created_at": "2026-12-08T09:57:46Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.04,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.02x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.0,
+          "max": 20,
+          "reason": "price change h1 -0.0%, h6 -0.0%, h24 -0.0% (weighted momentum -0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 11.14,
+          "max": 20,
+          "reason": "last hour: 5 buys vs 3 sells (62% buys), 4 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,336"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,685 (FDV $1,685)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "pair": "JOB / SOL",
+      "token": "JOB",
+      "score": 50.78,
+      "price_usd": "0.0037393553195195825474206197267515131437182562881390832668240796",
+      "market_cap_usd": "3666674.05344503",
+      "fdv_usd": "3666620.83367787",
+      "reserve_usd": "215833.3769",
+      "volume_h24_usd": "1039692.3181861",
+      "price_change_h1_pct": "-4.773",
+      "price_change_h24_pct": "-22.248",
+      "pool_created_at": "2026-10-27T19:13:28Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 12.28,
+          "max": 25,
+          "reason": "1h volume pace is 0.73x the 24h average; 24h turnover is 4.82x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 7.64,
+          "max": 20,
+          "reason": "price change h1 -4.8%, h6 +0.3%, h24 -22.2% (weighted momentum -6.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.86,
+          "max": 20,
+          "reason": "last hour: 384 buys vs 348 sells (52% buys), 102 buyers vs 111 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $215,833"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 8,
+          "max": 10,
+          "reason": "market cap $3,666,674 (FDV $3,666,621)"
+        },
+        {
+          "name": "freshness",
+          "points": 4,
+          "max": 10,
+          "reason": "pool is 42 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "pair": "SPCX / USDC",
+      "token": "SPCX",
+      "score": 49.89,
+      "price_usd": "130.667842761141860340063192857442395338941606",
+      "market_cap_usd": "13991228.955108",
+      "fdv_usd": "13982364.0507715",
+      "reserve_usd": "2302367.671",
+      "volume_h24_usd": "5134720.90675709",
+      "price_change_h1_pct": "0.149",
+      "price_change_h24_pct": "0.589",
+      "pool_created_at": "2026-06-12T15:57:12Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 5.58,
+          "max": 25,
+          "reason": "1h volume pace is 0.29x the 24h average; 24h turnover is 2.23x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.14,
+          "max": 20,
+          "reason": "price change h1 +0.1%, h6 +0.7%, h24 +0.6% (weighted momentum +0.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 13.17,
+          "max": 20,
+          "reason": "last hour: 110 buys vs 59 sells (65% buys), 33 buyers vs 18 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,302,368"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $13,991,229 (FDV $13,982,364)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 179 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "pair": "SI / NVDAx",
+      "token": "SI",
+      "score": 49.88,
+      "price_usd": "0.0151519901476626845116622706450892471602022818800287183469203444",
+      "market_cap_usd": "15058500.7485506",
+      "fdv_usd": "15058500.7120189",
+      "reserve_usd": "469502.2548",
+      "volume_h24_usd": "162344.886728657",
+      "price_change_h1_pct": "3.291",
+      "price_change_h24_pct": "-9.191",
+      "pool_created_at": "2026-09-21T15:45:01Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 5.08,
+          "max": 25,
+          "reason": "1h volume pace is 0.92x the 24h average; 24h turnover is 0.35x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.99,
+          "max": 20,
+          "reason": "price change h1 +3.3%, h6 +0.6%, h24 -9.2% (weighted momentum -0.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 16.81,
+          "max": 20,
+          "reason": "last hour: 16 buys vs 6 sells (73% buys), 13 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $469,502"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $15,058,501 (FDV $15,058,501)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 78 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "pair": "BITCOINER / WBTC",
+      "token": "BITCOINER",
+      "score": 49.12,
+      "price_usd": "0.000149608391111786458013764657123604123410481057254697906132312922",
+      "market_cap_usd": null,
+      "fdv_usd": "148118.821455942",
+      "reserve_usd": "36570.1388",
+      "volume_h24_usd": "949962.646730429",
+      "price_change_h1_pct": "19.283",
+      "price_change_h24_pct": "-35.933",
+      "pool_created_at": "2026-12-07T01:03:45Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.37x the 24h average; 24h turnover is 25.98x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 11.15,
+          "max": 20,
+          "reason": "price change h1 +19.3%, h6 +2.7%, h24 -35.9% (weighted momentum +3.3)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 3.97,
+          "max": 20,
+          "reason": "last hour: 91 buys vs 114 sells (44% buys), 60 buyers vs 78 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $36,570"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $148,119 (FDV $148,119)"
+        },
+        {
+          "name": "freshness",
+          "points": 8,
+          "max": 10,
+          "reason": "pool is 1.4 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "59bWi4mR9sQTx5cYXnDzfMiYGCnPV2PWyUUiB45EKDuG",
+      "pair": "DCTY / SOL",
+      "token": "DCTY",
+      "score": 48.96,
+      "price_usd": "0.00000228697955821803385116962159280275696433199512343453809045790491",
+      "market_cap_usd": null,
+      "fdv_usd": "2291.48582",
+      "reserve_usd": "1815.498",
+      "volume_h24_usd": "976.7506428021",
+      "price_change_h1_pct": "-23.374",
+      "price_change_h24_pct": "-23.374",
+      "pool_created_at": "2026-12-08T09:58:11Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 16.35,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.54x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 1.82,
+          "max": 20,
+          "reason": "price change h1 -23.4%, h6 -23.4%, h24 -23.4% (weighted momentum -23.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 14.79,
+          "max": 20,
+          "reason": "last hour: 18 buys vs 9 sells (67% buys), 15 buyers vs 6 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,815"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,291 (FDV $2,291)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "28cKwFoxg5dB2QBFpFct4xkC4hKp8uPQySqWvkCqG3tS",
+      "pair": "PFP / SOL",
+      "token": "PFP",
+      "score": 48.24,
+      "price_usd": "0.0000162411130109028602381794318696092104084737676413165171509911226",
+      "market_cap_usd": null,
+      "fdv_usd": "17257.20267",
+      "reserve_usd": "1065.254",
+      "volume_h24_usd": "194.5898350901",
+      "price_change_h1_pct": "-4.42",
+      "price_change_h24_pct": "-4.42",
+      "pool_created_at": "2026-12-08T09:59:12Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.46,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.18x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 8.45,
+          "max": 20,
+          "reason": "price change h1 -4.4%, h6 -4.4%, h24 -4.4% (weighted momentum -4.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 5.33,
+          "max": 20,
+          "reason": "last hour: 38 buys vs 42 sells (48% buys), 34 buyers vs 39 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,065"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $17,257 (FDV $17,257)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "pair": "Pois / SOL",
+      "token": "Pois",
+      "score": 47.57,
+      "price_usd": "0.0015827286939043007429103052708108045731015609774115876213092904",
+      "market_cap_usd": "1580156.74194593",
+      "fdv_usd": "1580156.74194588",
+      "reserve_usd": "111872.1054",
+      "volume_h24_usd": "544251.552238506",
+      "price_change_h1_pct": "-0.9",
+      "price_change_h24_pct": "-32.369",
+      "pool_created_at": "2025-09-25T05:26:21Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 12.0,
+          "max": 25,
+          "reason": "1h volume pace is 0.70x the 24h average; 24h turnover is 4.86x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 6.73,
+          "max": 20,
+          "reason": "price change h1 -0.9%, h6 -8.1%, h24 -32.4% (weighted momentum -9.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.84,
+          "max": 20,
+          "reason": "last hour: 111 buys vs 99 sells (53% buys), 67 buyers vs 75 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $111,872"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 8,
+          "max": 10,
+          "reason": "market cap $1,580,157 (FDV $1,580,157)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 439 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "81znWCrthP9G33QKSKKZXU6gNCmzie128wC5Yi94tKEx",
+      "pair": "$AURA / SOL",
+      "token": "$AURA",
+      "score": 47.16,
+      "price_usd": "0.00000154853561017378313645000696000171765411995591322140751840779455",
+      "market_cap_usd": null,
+      "fdv_usd": "2362.851544",
+      "reserve_usd": "342.6682",
+      "volume_h24_usd": "917.9464730749",
+      "price_change_h1_pct": "-30.007",
+      "price_change_h24_pct": "-30.007",
+      "pool_created_at": "2026-12-08T09:57:06Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 21.7,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 2.68x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -30.0%, h6 -30.0%, h24 -30.0% (weighted momentum -30.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 9.46,
+          "max": 20,
+          "reason": "last hour: 48 buys vs 37 sells (56% buys), 13 buyers vs 10 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $343"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,363 (FDV $2,363)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "pair": "mihao / SOL",
+      "token": "mihao",
+      "score": 46.52,
+      "price_usd": "0.00334592331276628528218860589845347689009964489088209675974748132",
+      "market_cap_usd": "3147822.72537823",
+      "fdv_usd": "3147822.70028934",
+      "reserve_usd": "221842.3818",
+      "volume_h24_usd": "643736.741344418",
+      "price_change_h1_pct": "-0.081",
+      "price_change_h24_pct": "6.211",
+      "pool_created_at": "2026-10-25T16:43:15Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 7.25,
+          "max": 25,
+          "reason": "1h volume pace is 0.15x the 24h average; 24h turnover is 2.90x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.55,
+          "max": 20,
+          "reason": "price change h1 -0.1%, h6 +1.2%, h24 +6.2% (weighted momentum +1.6)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 4.72,
+          "max": 20,
+          "reason": "last hour: 53 buys vs 61 sells (46% buys), 29 buyers vs 36 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $221,842"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 8,
+          "max": 10,
+          "reason": "market cap $3,147,823 (FDV $3,147,823)"
+        },
+        {
+          "name": "freshness",
+          "points": 4,
+          "max": 10,
+          "reason": "pool is 44 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "pair": "AgenC / SOL",
+      "token": "AgenC",
+      "score": 46.42,
+      "price_usd": "0.00114097327256403394080274669634122957845045130923129164068354905",
+      "market_cap_usd": "1140870.02551657",
+      "fdv_usd": "1140870.02551657",
+      "reserve_usd": "126981.6556",
+      "volume_h24_usd": "71945.8336828399",
+      "price_change_h1_pct": "0.785",
+      "price_change_h24_pct": "-2.235",
+      "pool_created_at": "2026-05-01T00:05:27Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 1.42,
+          "max": 25,
+          "reason": "1h volume pace is 0.23x the 24h average; 24h turnover is 0.57x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.27,
+          "max": 20,
+          "reason": "price change h1 +0.8%, h6 +2.8%, h24 -2.2% (weighted momentum +0.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 12.73,
+          "max": 20,
+          "reason": "last hour: 14 buys vs 7 sells (67% buys), 9 buyers vs 6 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $126,982"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 8,
+          "max": 10,
+          "reason": "market cap $1,140,870 (FDV $1,140,870)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 221 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+      "pair": "FLOAT / SOL",
+      "token": "FLOAT",
+      "score": 45.82,
+      "price_usd": "0.00115974003882207232475004303486289282496913787934204790964156032",
+      "market_cap_usd": "956305.792409654",
+      "fdv_usd": "956305.792409654",
+      "reserve_usd": "175762.7688",
+      "volume_h24_usd": "174044.874069526",
+      "price_change_h1_pct": "3.638",
+      "price_change_h24_pct": "-10.339",
+      "pool_created_at": "2026-10-28T22:15:43Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 2.48,
+          "max": 25,
+          "reason": "1h volume pace is 0.09x the 24h average; 24h turnover is 0.99x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.45,
+          "max": 20,
+          "reason": "price change h1 +3.6%, h6 -4.4%, h24 -10.3% (weighted momentum -1.6)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 7.89,
+          "max": 20,
+          "reason": "last hour: 8 buys vs 8 sells (50% buys), 8 buyers vs 6 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $175,763"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $956,306 (FDV $956,306)"
+        },
+        {
+          "name": "freshness",
+          "points": 4,
+          "max": 10,
+          "reason": "pool is 40 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "pair": "Blip / WBTC",
+      "token": "Blip",
+      "score": 45.57,
+      "price_usd": "0.000241161375460757545022468127269116825247708803615989568003796184",
+      "market_cap_usd": "228226.635775682",
+      "fdv_usd": "228226.635775682",
+      "reserve_usd": "46591.5367",
+      "volume_h24_usd": "505978.134385469",
+      "price_change_h1_pct": "2.841",
+      "price_change_h24_pct": "-47.022",
+      "pool_created_at": "2026-12-06T12:26:44Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.32x the 24h average; 24h turnover is 10.86x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 6.61,
+          "max": 20,
+          "reason": "price change h1 +2.8%, h6 -5.7%, h24 -47.0% (weighted momentum -9.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 4.96,
+          "max": 20,
+          "reason": "last hour: 64 buys vs 76 sells (46% buys), 48 buyers vs 54 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $46,592"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $228,227 (FDV $228,227)"
+        },
+        {
+          "name": "freshness",
+          "points": 8,
+          "max": 10,
+          "reason": "pool is 1.9 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "pair": "PQC / SOL",
+      "token": "PQC",
+      "score": 45.22,
+      "price_usd": "0.000075083962236471199222781999846198719067099035234823826875526372",
+      "market_cap_usd": "70525.7173370982",
+      "fdv_usd": "70525.7173370982",
+      "reserve_usd": "30210.2468",
+      "volume_h24_usd": "79932.6924830555",
+      "price_change_h1_pct": "-9.283",
+      "price_change_h24_pct": "-48.989",
+      "pool_created_at": "2026-10-08T02:44:04Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 7.92,
+          "max": 25,
+          "reason": "1h volume pace is 0.63x the 24h average; 24h turnover is 2.65x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 2.95,
+          "max": 20,
+          "reason": "price change h1 -9.3%, h6 -19.0%, h24 -49.0% (weighted momentum -20.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 16.35,
+          "max": 20,
+          "reason": "last hour: 65 buys vs 23 sells (74% buys), 46 buyers vs 20 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $30,210"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $70,526 (FDV $70,526)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 61 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "GcLoCwwJ5W2GVmwHVprs5hJjoNXrfzH3xJKpuL2mRK7L",
+      "pair": "TUNNEL / SOL",
+      "token": "TUNNEL",
+      "score": 44.66,
+      "price_usd": "0.00000006033223807155847744494145083276422980333013373211016224978952",
+      "market_cap_usd": null,
+      "fdv_usd": "60.33223807",
+      "reserve_usd": "74.5264",
+      "volume_h24_usd": "5599.8995863297",
+      "price_change_h1_pct": "-98.559",
+      "price_change_h24_pct": "-98.559",
+      "pool_created_at": "2026-12-08T09:57:30Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 25,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 75.14x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -98.6%, h6 -98.6%, h24 -98.6% (weighted momentum -98.6)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 3.66,
+          "max": 20,
+          "reason": "last hour: 58 buys vs 112 sells (34% buys), 57 buyers vs 46 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $75"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $60 (FDV $60)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "distribution_pressure: sells dominate the last hour",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN",
+      "pair": "ANSEM / SOL",
+      "token": "ANSEM",
+      "score": 44.25,
+      "price_usd": "0.021844908649342251505027568957712135600719238247058938363028056",
+      "market_cap_usd": "21787295.0203044",
+      "fdv_usd": "21787041.8919605",
+      "reserve_usd": "119217.5097",
+      "volume_h24_usd": "323865.165515839",
+      "price_change_h1_pct": "1.658",
+      "price_change_h24_pct": "28.363",
+      "pool_created_at": "2026-06-28T06:38:56Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 6.79,
+          "max": 25,
+          "reason": "1h volume pace is 0.28x the 24h average; 24h turnover is 2.72x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 13.14,
+          "max": 20,
+          "reason": "price change h1 +1.7%, h6 +8.2%, h24 +28.4% (weighted momentum +9.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.32,
+          "max": 20,
+          "reason": "last hour: 41 buys vs 42 sells (49% buys), 37 buyers vs 38 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $119,218"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $21,787,295 (FDV $21,787,042)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 163 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "8L1mb9TdwFx1F87PQKgU3ZtuqCxEd2anRc1B6khbQKt5",
+      "pair": "VAGUEPOST / SOL",
+      "token": "VAGUEPOST",
+      "score": 43.37,
+      "price_usd": "0.0000017454787636428309950655402609955924090318099744548509427105246",
+      "market_cap_usd": null,
+      "fdv_usd": "1745.478764",
+      "reserve_usd": "1384.4852",
+      "volume_h24_usd": "1463.6094582613",
+      "price_change_h1_pct": "-24.119",
+      "price_change_h24_pct": "-24.119",
+      "pool_created_at": "2026-12-08T09:58:07Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 17.64,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 1.06x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 1.56,
+          "max": 20,
+          "reason": "price change h1 -24.1%, h6 -24.1%, h24 -24.1% (weighted momentum -24.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.17,
+          "max": 20,
+          "reason": "last hour: 23 buys vs 22 sells (51% buys), 20 buyers vs 15 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,384"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,745 (FDV $1,745)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "7BhHXwiFmmPPgdHN4AmWJxWktYhCin9cL7frxAiXC9hN",
+      "pair": "Punch / SOL",
+      "token": "Punch",
+      "score": 42.78,
+      "price_usd": "0.00000170623571841233125232919514101850009949667058457938308502780464",
+      "market_cap_usd": null,
+      "fdv_usd": "1732.123486",
+      "reserve_usd": "1372.561",
+      "volume_h24_usd": "1301.9850363664",
+      "price_change_h1_pct": "-22.13",
+      "price_change_h24_pct": "-22.13",
+      "pool_created_at": "2026-12-08T09:57:51Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 17.37,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.95x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 2.25,
+          "max": 20,
+          "reason": "price change h1 -22.1%, h6 -22.1%, h24 -22.1% (weighted momentum -22.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 7.16,
+          "max": 20,
+          "reason": "last hour: 18 buys vs 18 sells (50% buys), 17 buyers vs 15 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,373"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,732 (FDV $1,732)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "pair": "Suzy / SOL",
+      "token": "Suzy",
+      "score": 42.6,
+      "price_usd": "0.000322827543809250937929981803089303193864676436285703790163066095",
+      "market_cap_usd": "319998.667173179",
+      "fdv_usd": "319998.667173178",
+      "reserve_usd": "41934.8728",
+      "volume_h24_usd": "179180.505132962",
+      "price_change_h1_pct": "5.022",
+      "price_change_h24_pct": "-35.189",
+      "pool_created_at": "2026-12-04T12:30:50Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 12.7,
+          "max": 25,
+          "reason": "1h volume pace is 0.77x the 24h average; 24h turnover is 4.27x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 6.42,
+          "max": 20,
+          "reason": "price change h1 +5.0%, h6 -19.0%, h24 -35.2% (weighted momentum -10.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 1.48,
+          "max": 20,
+          "reason": "last hour: 127 buys vs 185 sells (41% buys), 27 buyers vs 59 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $41,935"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $319,999 (FDV $319,999)"
+        },
+        {
+          "name": "freshness",
+          "points": 6,
+          "max": 10,
+          "reason": "pool is 3.9 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "2sreqwQLWwTMcwsotQiJEFXr1XQTkDGwA1wYPCsNfwLM",
+      "pair": "derpdoob / SOL",
+      "token": "derpdoob",
+      "score": 42.24,
+      "price_usd": "0.000000231390137195478745127507807372079275520588482332361842515386617",
+      "market_cap_usd": null,
+      "fdv_usd": "852.6859084",
+      "reserve_usd": "382.7353",
+      "volume_h24_usd": "454.8982919779",
+      "price_change_h1_pct": "-75.03",
+      "price_change_h24_pct": "-75.03",
+      "pool_created_at": "2026-12-08T09:58:12Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 17.97,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 1.19x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -75.0%, h6 -75.0%, h24 -75.0% (weighted momentum -75.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.27,
+          "max": 20,
+          "reason": "last hour: 39 buys vs 38 sells (51% buys), 7 buyers vs 5 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $383"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $853 (FDV $853)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "pair": "TRUMP / USDC",
+      "token": "TRUMP",
+      "score": 42.15,
+      "price_usd": "0.76041636366186721500776923661757126727346141544608495345056765",
+      "market_cap_usd": "231066226.729985",
+      "fdv_usd": "760415365.066212",
+      "reserve_usd": "3328874.9191",
+      "volume_h24_usd": "1498479.13185662",
+      "price_change_h1_pct": "0.903",
+      "price_change_h24_pct": "1.363",
+      "pool_created_at": "2025-01-18T06:53:58Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 4.37,
+          "max": 25,
+          "reason": "1h volume pace is 0.82x the 24h average; 24h turnover is 0.45x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.3,
+          "max": 20,
+          "reason": "price change h1 +0.9%, h6 +0.4%, h24 +1.4% (weighted momentum +0.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.48,
+          "max": 20,
+          "reason": "last hour: 103 buys vs 77 sells (57% buys), 21 buyers vs 21 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $3,328,875"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 2,
+          "max": 10,
+          "reason": "market cap $231,066,227 (FDV $760,415,365)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 689 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "pair": "CATE / SOL",
+      "token": "CATE",
+      "score": 41.91,
+      "price_usd": "0.018983361912893938584153624378977134184211014758823938680120294",
+      "market_cap_usd": "18357905.3074194",
+      "fdv_usd": "18353382.7466709",
+      "reserve_usd": "1251085.2137",
+      "volume_h24_usd": "346332.258465703",
+      "price_change_h1_pct": "1.453",
+      "price_change_h24_pct": "1.073",
+      "pool_created_at": "2026-07-26T16:32:43Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 0.69,
+          "max": 25,
+          "reason": "1h volume pace is 0.38x the 24h average; 24h turnover is 0.28x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.27,
+          "max": 20,
+          "reason": "price change h1 +1.5%, h6 -0.6%, h24 +1.1% (weighted momentum +0.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 9.95,
+          "max": 20,
+          "reason": "last hour: 83 buys vs 58 sells (59% buys), 53 buyers vs 42 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,251,085"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $18,357,905 (FDV $18,353,383)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 135 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
+      "pair": "STRK / USDC",
+      "token": "STRK",
+      "score": 41.71,
+      "price_usd": "0.0544935848018398714026698716034904631520514572766315025140451925",
+      "market_cap_usd": "430911835.279539",
+      "fdv_usd": "2370020.48275443",
+      "reserve_usd": "215300.534",
+      "volume_h24_usd": "792085.193815244",
+      "price_change_h1_pct": "-1.008",
+      "price_change_h24_pct": "-4.423",
+      "pool_created_at": "2026-01-15T17:21:27Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 9.2,
+          "max": 25,
+          "reason": "1h volume pace is 0.07x the 24h average; 24h turnover is 3.68x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 8.47,
+          "max": 20,
+          "reason": "price change h1 -1.0%, h6 -9.9%, h24 -4.4% (weighted momentum -4.4)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.04,
+          "max": 20,
+          "reason": "last hour: 23 buys vs 20 sells (53% buys), 9 buyers vs 8 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 12,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $215,301"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 2,
+          "max": 10,
+          "reason": "market cap $430,911,835 (FDV $2,370,020)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 327 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "pair": "ZEC / SOL",
+      "token": "ZEC",
+      "score": 41.61,
+      "price_usd": "766.44031925019420385025090316714688863142024",
+      "market_cap_usd": "80590711.6936413",
+      "fdv_usd": "80590709.1993954",
+      "reserve_usd": "2850963.7864",
+      "volume_h24_usd": "10492375.9400433",
+      "price_change_h1_pct": "0.313",
+      "price_change_h24_pct": "-8.202",
+      "pool_created_at": "2026-05-09T02:35:31Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 9.24,
+          "max": 25,
+          "reason": "1h volume pace is 0.50x the 24h average; 24h turnover is 3.68x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.44,
+          "max": 20,
+          "reason": "price change h1 +0.3%, h6 -0.4%, h24 -8.2% (weighted momentum -1.6)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 3.93,
+          "max": 20,
+          "reason": "last hour: 200 buys vs 280 sells (42% buys), 51 buyers vs 57 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,850,964"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 2,
+          "max": 10,
+          "reason": "market cap $80,590,712 (FDV $80,590,709)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 213 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "pair": "ANSEM / SOL",
+      "token": "ANSEM",
+      "score": 41.16,
+      "price_usd": "0.0218479341813454749958418878666116294546316929796211103384411672",
+      "market_cap_usd": "21790312.5707899",
+      "fdv_usd": "21790059.4073876",
+      "reserve_usd": "766878.5164",
+      "volume_h24_usd": "686854.021786646",
+      "price_change_h1_pct": "1.303",
+      "price_change_h24_pct": "28.416",
+      "pool_created_at": "2026-06-16T21:05:48Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 2.24,
+          "max": 25,
+          "reason": "1h volume pace is 0.47x the 24h average; 24h turnover is 0.90x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 13.07,
+          "max": 20,
+          "reason": "price change h1 +1.3%, h6 +8.1%, h24 +28.4% (weighted momentum +8.8)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 4.85,
+          "max": 20,
+          "reason": "last hour: 55 buys vs 67 sells (45% buys), 45 buyers vs 50 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $766,879"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 4,
+          "max": 10,
+          "reason": "market cap $21,790,313 (FDV $21,790,059)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 175 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "CYXSNwb87rLmrUSCPQiCxtabFnioRkkf6NNGS2p3Fajk",
+      "pair": "kfc / SOL",
+      "token": "kfc",
+      "score": 40.38,
+      "price_usd": "0.00000065577570567092564687167512842072334609966587687975295019520347",
+      "market_cap_usd": null,
+      "fdv_usd": "1495.0557574",
+      "reserve_usd": "1524.2247",
+      "volume_h24_usd": "318.2373612527",
+      "price_change_h1_pct": "-55.652",
+      "price_change_h24_pct": "-55.652",
+      "pool_created_at": "2026-12-08T09:58:06Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.52,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.21x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -55.7%, h6 -55.7%, h24 -55.7% (weighted momentum -55.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.86,
+          "max": 20,
+          "reason": "last hour: 50 buys vs 43 sells (54% buys), 8 buyers vs 6 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,524"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,495 (FDV $1,495)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "728CGYRc9nBMEmgSLjfNZKtAiZZH5bdzWMjdNZe6UuEx",
+      "pair": "pump / SOL",
+      "token": "pump",
+      "score": 39.99,
+      "price_usd": "0.000000528645669871975332085589514528273637411298357102637905409044928",
+      "market_cap_usd": null,
+      "fdv_usd": "1057.2913398",
+      "reserve_usd": "373.7832",
+      "volume_h24_usd": "311.6895800321",
+      "price_change_h1_pct": "-68.696",
+      "price_change_h24_pct": "-68.696",
+      "pool_created_at": "2026-12-08T09:57:56Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 17.08,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.83x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -68.7%, h6 -68.7%, h24 -68.7% (weighted momentum -68.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.91,
+          "max": 20,
+          "reason": "last hour: 43 buys vs 41 sells (51% buys), 9 buyers vs 9 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $374"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,057 (FDV $1,057)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "pair": "FIONA / SOL",
+      "token": "FIONA",
+      "score": 39.97,
+      "price_usd": "0.000207503776873693420568351501309416417398544497013552807408995246",
+      "market_cap_usd": "204178.136975268",
+      "fdv_usd": "204178.136625609",
+      "reserve_usd": "50243.3468",
+      "volume_h24_usd": "120263.711761946",
+      "price_change_h1_pct": "5.344",
+      "price_change_h24_pct": "-8.968",
+      "pool_created_at": "2026-11-19T20:53:29Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 6.0,
+          "max": 25,
+          "reason": "1h volume pace is 0.50x the 24h average; 24h turnover is 2.39x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.82,
+          "max": 20,
+          "reason": "price change h1 +5.3%, h6 -4.6%, h24 -9.0% (weighted momentum -0.5)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 1.15,
+          "max": 20,
+          "reason": "last hour: 45 buys vs 72 sells (38% buys), 32 buyers vs 56 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $50,243"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $204,178 (FDV $204,178)"
+        },
+        {
+          "name": "freshness",
+          "points": 4,
+          "max": 10,
+          "reason": "pool is 19 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6",
+      "pair": "duh / SOL",
+      "token": "duh",
+      "score": 39.78,
+      "price_usd": "0.000132126426698744264997864456697932342543408486344635709098192204",
+      "market_cap_usd": "128132.733502708",
+      "fdv_usd": "128132.67688837",
+      "reserve_usd": "29502.7606",
+      "volume_h24_usd": "86058.9709814433",
+      "price_change_h1_pct": "4.626",
+      "price_change_h24_pct": "-29.419",
+      "pool_created_at": "2026-11-10T18:20:18Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 7.29,
+          "max": 25,
+          "reason": "1h volume pace is 0.31x the 24h average; 24h turnover is 2.92x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.08,
+          "max": 20,
+          "reason": "price change h1 +4.6%, h6 +12.7%, h24 -29.4% (weighted momentum +0.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 2.41,
+          "max": 20,
+          "reason": "last hour: 13 buys vs 17 sells (43% buys), 8 buyers vs 14 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $29,503"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $128,133 (FDV $128,133)"
+        },
+        {
+          "name": "freshness",
+          "points": 4,
+          "max": 10,
+          "reason": "pool is 28 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "GmEXjNmUgqM78FtD8XKxykA7tvrckwFxqwy71UjUeFqd",
+      "pair": "CALLOOOR / ASSETS",
+      "token": "CALLOOOR",
+      "score": 39.61,
+      "price_usd": "0.00000257614181804985313463337745466216868374703097973707504753427958",
+      "market_cap_usd": null,
+      "fdv_usd": "2378.831219",
+      "reserve_usd": null,
+      "volume_h24_usd": "725.0217320702",
+      "price_change_h1_pct": "-14.266",
+      "price_change_h24_pct": "-14.266",
+      "pool_created_at": "2026-12-08T09:59:25Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.00x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 5.01,
+          "max": 20,
+          "reason": "price change h1 -14.3%, h6 -14.3%, h24 -14.3% (weighted momentum -14.3)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.6,
+          "max": 20,
+          "reason": "last hour: 2 buys vs 2 sells (50% buys), 2 buyers vs 2 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 0,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $0"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $2,379 (FDV $2,379)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "pair": "QI / SOL",
+      "token": "QI",
+      "score": 38.91,
+      "price_usd": "0.00057544922336352595366438707268568790087239568934064564845268368",
+      "market_cap_usd": "548175.470944828",
+      "fdv_usd": "548175.470944827",
+      "reserve_usd": "83139.2949",
+      "volume_h24_usd": "152909.076289033",
+      "price_change_h1_pct": "-3.337",
+      "price_change_h24_pct": "-34.606",
+      "pool_created_at": "2026-10-09T04:48:07Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 4.6,
+          "max": 25,
+          "reason": "1h volume pace is 0.41x the 24h average; 24h turnover is 1.84x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 4.69,
+          "max": 20,
+          "reason": "price change h1 -3.3%, h6 -22.0%, h24 -34.6% (weighted momentum -15.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 8.62,
+          "max": 20,
+          "reason": "last hour: 35 buys vs 27 sells (56% buys), 27 buyers vs 25 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 9,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $83,139"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 10,
+          "max": 10,
+          "reason": "market cap $548,175 (FDV $548,175)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 60 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "CXYyiyGMNNnwT6346oL6PjxLz8cF3sEEWu4nz8yWHyHi",
+      "pair": "$AURA / SOL",
+      "token": "$AURA",
+      "score": 38.81,
+      "price_usd": "0.000000536460996976900135946104846725395872324727516844525161393408828",
+      "market_cap_usd": null,
+      "fdv_usd": "1079.7673742",
+      "reserve_usd": "478.5218",
+      "volume_h24_usd": "127.8720546395",
+      "price_change_h1_pct": "-68.012",
+      "price_change_h24_pct": "-68.012",
+      "pool_created_at": "2026-12-08T09:57:44Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.67,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.27x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -68.0%, h6 -68.0%, h24 -68.0% (weighted momentum -68.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 7.14,
+          "max": 20,
+          "reason": "last hour: 23 buys vs 24 sells (49% buys), 6 buyers vs 5 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $479"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,080 (FDV $1,080)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "2dKCETqBBywP1AkCXheUcovyaLrbvmJpBu2iLACGjgox",
+      "pair": "nice / SOL",
+      "token": "nice",
+      "score": 38.55,
+      "price_usd": "0.00000195195967628370624982973173071241068349057708604698607084442828",
+      "market_cap_usd": null,
+      "fdv_usd": "1951.959676",
+      "reserve_usd": "1538.1584",
+      "volume_h24_usd": "1802.4585554307",
+      "price_change_h1_pct": "-29.169",
+      "price_change_h24_pct": "-29.169",
+      "pool_created_at": "2026-12-08T09:57:08Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 17.93,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 1.17x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -29.2%, h6 -29.2%, h24 -29.2% (weighted momentum -29.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 4.62,
+          "max": 20,
+          "reason": "last hour: 11 buys vs 16 sells (41% buys), 11 buyers vs 10 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,538"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,952 (FDV $1,952)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "pair": "USELESS / SOL",
+      "token": "USELESS",
+      "score": 37.65,
+      "price_usd": "0.0833346754678111264536088637041293866834682476581402444925644",
+      "market_cap_usd": "83329705.558291",
+      "fdv_usd": "83257739.4242885",
+      "reserve_usd": "2321503.839",
+      "volume_h24_usd": "401836.766411306",
+      "price_change_h1_pct": "0.472",
+      "price_change_h24_pct": "2.959",
+      "pool_created_at": "2026-05-01T00:03:14Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 5.92,
+          "max": 25,
+          "reason": "1h volume pace is 1.05x the 24h average; 24h turnover is 0.17x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 10.77,
+          "max": 20,
+          "reason": "price change h1 +0.5%, h6 +4.6%, h24 +3.0% (weighted momentum +2.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 1.96,
+          "max": 20,
+          "reason": "last hour: 57 buys vs 77 sells (43% buys), 8 buyers vs 20 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,321,504"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 2,
+          "max": 10,
+          "reason": "market cap $83,329,706 (FDV $83,257,739)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 221 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "3fczYvjjBFN9ubGQSredyHTgbC1yqqYbNuXv31h9aRZX",
+      "pair": "Christmas cat / SOL",
+      "token": "Christmas cat",
+      "score": 37.47,
+      "price_usd": "0.0000016904151572960049811425088241094468304888638264442332071457216",
+      "market_cap_usd": null,
+      "fdv_usd": "1690.415157",
+      "reserve_usd": "1340.3921",
+      "volume_h24_usd": "146.0115858988",
+      "price_change_h1_pct": "-10.864",
+      "price_change_h24_pct": "-10.864",
+      "pool_created_at": "2026-12-08T09:59:03Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.27,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.11x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 6.2,
+          "max": 20,
+          "reason": "price change h1 -10.9%, h6 -10.9%, h24 -10.9% (weighted momentum -10.9)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 0,
+          "max": 20,
+          "reason": "last hour: 2 buys vs 4 sells (33% buys), 2 buyers vs 4 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $1,340"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,690 (FDV $1,690)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "4qRjY26ahJLmjanwbeM1htN2UaH6uvMdguSzCLq7Lt8A",
+      "pair": "cap / SOL",
+      "token": "cap",
+      "score": 35.29,
+      "price_usd": "0.0000009963691909687909050351822210239610411063409006429916253420226",
+      "market_cap_usd": null,
+      "fdv_usd": "1992.738382",
+      "reserve_usd": "794.7084",
+      "volume_h24_usd": "90.7738512343",
+      "price_change_h1_pct": "-41.531",
+      "price_change_h24_pct": "-41.531",
+      "pool_created_at": "2026-12-08T09:58:20Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.29,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.11x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -41.5%, h6 -41.5%, h24 -41.5% (weighted momentum -41.5)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 4.0,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 9 sells (40% buys), 4 buyers vs 4 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $795"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,993 (FDV $1,993)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "GoqQzeAvbNJgNskyxZi15GfR26xGce6dCSjXZxKYqJsJ",
+      "pair": "CALLOOOR / SOL",
+      "token": "CALLOOOR",
+      "score": 32.55,
+      "price_usd": "0.0000447381614860019203390052077396534483165583207210139711000495648",
+      "market_cap_usd": "43624.7176403886",
+      "fdv_usd": "43624.7176403886",
+      "reserve_usd": "21262.9577",
+      "volume_h24_usd": "208401.245474901",
+      "price_change_h1_pct": "5.117",
+      "price_change_h24_pct": "-67.536",
+      "pool_created_at": "2026-08-12T19:30:21Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.08x the 24h average; 24h turnover is 9.80x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 7.12,
+          "max": 20,
+          "reason": "price change h1 +5.1%, h6 +9.1%, h24 -67.5% (weighted momentum -8.2)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 1.43,
+          "max": 20,
+          "reason": "last hour: 6 buys vs 9 sells (40% buys), 5 buyers vs 9 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 6,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $21,263"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 6,
+          "max": 10,
+          "reason": "market cap $43,625 (FDV $43,625)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 118 days old"
+        }
+      ],
+      "risk_flags": [
+        "sharp_dump: down more than 50% in 24h"
+      ]
+    },
+    {
+      "pool_address": "RHAn6fd8gSbHzs8s1FxpTNjnbWCLinprLwnEn8GrJQ7",
+      "pair": "derpdoob / SOL",
+      "token": "derpdoob",
+      "score": 32.47,
+      "price_usd": "0.000000339100014336505901089103339646181579064884573835538366004698815",
+      "market_cap_usd": null,
+      "fdv_usd": "678.2000286",
+      "reserve_usd": "284.0282",
+      "volume_h24_usd": "64.5182996258",
+      "price_change_h1_pct": "-80.133",
+      "price_change_h24_pct": "-80.133",
+      "pool_created_at": "2026-12-08T09:57:33Z",
+      "sources": [
+        "new"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 15.57,
+          "max": 25,
+          "reason": "1h volume pace is 24.00x the 24h average; 24h turnover is 0.23x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -80.1%, h6 -80.1%, h24 -80.1% (weighted momentum -80.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 0.9,
+          "max": 20,
+          "reason": "last hour: 2 buys vs 6 sells (25% buys), 2 buyers vs 3 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $284"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $678 (FDV $678)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 0.0 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "brand_new_pool: less than 1 hour old, no track record"
+      ]
+    },
+    {
+      "pool_address": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+      "pair": "LAURA / SOL",
+      "token": "LAURA",
+      "score": 30.6,
+      "price_usd": "0.0000019916173974868204322359397391362117476519670191107873313407075",
+      "market_cap_usd": null,
+      "fdv_usd": "1988.6431647845",
+      "reserve_usd": "2107.8555",
+      "volume_h24_usd": "1369396.59324504",
+      "price_change_h1_pct": "-0.036",
+      "price_change_h24_pct": "-99.951",
+      "pool_created_at": "2026-12-07T00:45:46Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.00x the 24h average; 24h turnover is 649.66x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -0.0%, h6 -39.9%, h24 -100.0% (weighted momentum -32.0)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 6.6,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 1 sells (50% buys), 1 buyers vs 1 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $2,108"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $1,989 (FDV $1,989)"
+        },
+        {
+          "name": "freshness",
+          "points": 8,
+          "max": 10,
+          "reason": "pool is 1.4 days old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h"
+      ]
+    },
+    {
+      "pool_address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "pair": "Fartcoin / SOL",
+      "token": "Fartcoin",
+      "score": 29.01,
+      "price_usd": "0.0602864979918870363973384600308944127218881",
+      "market_cap_usd": "60587735.1031759",
+      "fdv_usd": "60587734.9839187",
+      "reserve_usd": "3727149.3527",
+      "volume_h24_usd": "368362.118074156",
+      "price_change_h1_pct": "0.523",
+      "price_change_h24_pct": "-4.761",
+      "pool_created_at": "2024-10-18T06:09:47Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 0.25,
+          "max": 25,
+          "reason": "1h volume pace is 0.33x the 24h average; 24h turnover is 0.10x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 9.76,
+          "max": 20,
+          "reason": "price change h1 +0.5%, h6 -0.0%, h24 -4.8% (weighted momentum -0.7)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 0,
+          "max": 20,
+          "reason": "last hour: 1 buys vs 16 sells (6% buys), 1 buyers vs 5 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 15,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $3,727,149"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 2,
+          "max": 10,
+          "reason": "market cap $60,587,735 (FDV $60,587,735)"
+        },
+        {
+          "name": "freshness",
+          "points": 2,
+          "max": 10,
+          "reason": "pool is 781 days old"
+        }
+      ],
+      "risk_flags": []
+    },
+    {
+      "pool_address": "8xKZsHJUf2JDCAURQeBe6iBHkvKmnFQFjGcLBjoCCace",
+      "pair": "ARS / SOL",
+      "token": "ARS",
+      "score": 26,
+      "price_usd": "0.0000062856992569111423115878602199917987737490287763392858361009701",
+      "market_cap_usd": null,
+      "fdv_usd": "6049.7227315957",
+      "reserve_usd": "4654.6863",
+      "volume_h24_usd": "1116203.72992223",
+      "price_change_h1_pct": "-30.454",
+      "price_change_h24_pct": "-74.507",
+      "pool_created_at": "2026-12-07T23:38:10Z",
+      "sources": [
+        "trending"
+      ],
+      "factors": [
+        {
+          "name": "volume_momentum",
+          "points": 10,
+          "max": 25,
+          "reason": "1h volume pace is 0.02x the 24h average; 24h turnover is 239.80x pool liquidity"
+        },
+        {
+          "name": "price_momentum",
+          "points": 0,
+          "max": 20,
+          "reason": "price change h1 -30.5%, h6 -63.1%, h24 -74.5% (weighted momentum -49.1)"
+        },
+        {
+          "name": "buy_pressure",
+          "points": 0,
+          "max": 20,
+          "reason": "last hour: 15 buys vs 32 sells (32% buys), 15 buyers vs 30 sellers"
+        },
+        {
+          "name": "liquidity_safety",
+          "points": 3,
+          "max": 15,
+          "reason": "pool liquidity (reserve) is $4,655"
+        },
+        {
+          "name": "long_tail_fit",
+          "points": 3,
+          "max": 10,
+          "reason": "market cap $6,050 (FDV $6,050)"
+        },
+        {
+          "name": "freshness",
+          "points": 10,
+          "max": 10,
+          "reason": "pool is 10.4 hours old"
+        }
+      ],
+      "risk_flags": [
+        "thin_liquidity: reserve under $10k, easy to move or rug",
+        "sharp_dump: down more than 50% in 24h",
+        "distribution_pressure: sells dominate the last hour"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "asset": "TEST-USDC",
+  "network": "solana-devnet (simulated locally)",
+  "balances": {
+    "AgentScout7Simulated1111111111111111111111111": "0.002000",
+    "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p": "0.008000"
+  },
+  "txs": {
+    "simtx_912d5eb31405d9001ae4948f": {
+      "from": "AgentScout7Simulated1111111111111111111111111",
+      "to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p",
+      "amount": "0.001",
+      "asset": "TEST-USDC",
+      "memo": "pay-per-call /leaderboard?top=5",
+      "ts": "2026-12-03T16:42:24+00:00",
+      "status": "settled"
+    },
+    "simtx_f19187d3a8aba7582f1041f3": {
+      "from": "AgentScout7Simulated1111111111111111111111111",
+      "to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p",
+      "amount": "0.002",
+      "asset": "TEST-USDC",
+      "memo": "pay-per-call /leaderboard?top=10",
+      "ts": "2026-12-03T16:42:35+00:00",
+      "status": "settled"
+    },
+    "simtx_2382cf5feac1b51775db475b": {
+      "from": "AgentScout7Simulated1111111111111111111111111",
+      "to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p",
+      "amount": "0.001",
+      "asset": "TEST-USDC",
+      "memo": "pay-per-call /leaderboard?top=5",
+      "ts": "2026-12-03T16:42:36+00:00",
+      "status": "settled"
+    },
+    "simtx_ef6497e0c27d90224efae794": {
+      "from": "AgentScout7Simulated1111111111111111111111111",
+      "to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p",
+      "amount": "0.001",
+      "asset": "TEST-USDC",
+      "memo": "pay-per-call /leaderboard?top=5",
+      "ts": "2026-12-08T09:59:41+00:00",
+      "status": "settled"
+    },
+    "simtx_770899e5b3b6d3e4ed1dce0d": {
+      "from": "AgentScout7Simulated1111111111111111111111111",
+      "to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p",
+      "amount": "0.002",
+      "asset": "TEST-USDC",
+      "memo": "pay-per-call /leaderboard?top=10",
+      "ts": "2026-12-08T09:59:43+00:00",
+      "status": "settled"
+    },
+    "simtx_1ee56691fafd18df6af8e719": {
+      "from": "AgentScout7Simulated1111111111111111111111111",
+      "to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p",
+      "amount": "0.001",
+      "asset": "TEST-USDC",
+      "memo": "pay-per-call /leaderboard?top=5",
+      "ts": "2026-12-08T09:59:45+00:00",
+      "status": "settled"
+    }
+  },
+  "redeemed": [
+    "simtx_912d5eb31405d9001ae4948f",
+    "simtx_f19187d3a8aba7582f1041f3",
+    "simtx_2382cf5feac1b51775db475b",
+    "simtx_ef6497e0c27d90224efae794",
+    "simtx_770899e5b3b6d3e4ed1dce0d",
+    "simtx_1ee56691fafd18df6af8e719"
+  ]
+}

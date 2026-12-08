@@ -1,0 +1,22 @@
+{"ts": "2026-12-03T16:42:24+00:00", "kind": "api_402_challenge", "resource": "/leaderboard?top=5", "amount": "0.001", "asset": "TEST-USDC", "pay_to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p"}
+{"ts": "2026-12-03T16:42:24+00:00", "kind": "agent_payment", "agent": "ScoutAgent-7", "tx_id": "simtx_912d5eb31405d9001ae4948f", "amount": "0.001", "asset": "TEST-USDC", "resource": "/leaderboard?top=5"}
+{"ts": "2026-12-03T16:42:35+00:00", "kind": "api_200_served", "resource": "/leaderboard?top=5", "tx_id": "simtx_912d5eb31405d9001ae4948f", "amount": "0.001", "pools_scored": 40}
+{"ts": "2026-12-03T16:42:35+00:00", "kind": "api_402_challenge", "resource": "/leaderboard?top=10", "amount": "0.002", "asset": "TEST-USDC", "pay_to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p"}
+{"ts": "2026-12-03T16:42:35+00:00", "kind": "agent_payment", "agent": "ScoutAgent-7", "tx_id": "simtx_f19187d3a8aba7582f1041f3", "amount": "0.002", "asset": "TEST-USDC", "resource": "/leaderboard?top=10"}
+{"ts": "2026-12-03T16:42:36+00:00", "kind": "api_200_served", "resource": "/leaderboard?top=10", "tx_id": "simtx_f19187d3a8aba7582f1041f3", "amount": "0.002", "pools_scored": 40}
+{"ts": "2026-12-03T16:42:36+00:00", "kind": "api_402_challenge", "resource": "/leaderboard?top=5", "amount": "0.001", "asset": "TEST-USDC", "pay_to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p"}
+{"ts": "2026-12-03T16:42:36+00:00", "kind": "agent_payment", "agent": "ScoutAgent-7", "tx_id": "simtx_2382cf5feac1b51775db475b", "amount": "0.001", "asset": "TEST-USDC", "resource": "/leaderboard?top=5"}
+{"ts": "2026-12-03T16:42:38+00:00", "kind": "api_200_served", "resource": "/leaderboard?top=5", "tx_id": "simtx_2382cf5feac1b51775db475b", "amount": "0.001", "pools_scored": 40}
+{"ts": "2026-12-03T16:42:38+00:00", "kind": "api_402_rejected", "tx_id": "simtx_912d5eb31405d9001ae4948f", "reason": "proof invalid, underpaid, or already redeemed"}
+{"ts": "2026-12-03T16:42:38+00:00", "kind": "demo_summary", "agent": "ScoutAgent-7", "paid_calls": 3, "spent": "0.004", "agent_balance": "0.006000", "radar_balance": "0.004000", "replay_test": "rejected (402) as expected"}
+{"ts": "2026-12-08T09:59:41+00:00", "kind": "api_402_challenge", "resource": "/leaderboard?top=5", "amount": "0.001", "asset": "TEST-USDC", "pay_to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p"}
+{"ts": "2026-12-08T09:59:41+00:00", "kind": "agent_payment", "agent": "ScoutAgent-7", "tx_id": "simtx_ef6497e0c27d90224efae794", "amount": "0.001", "asset": "TEST-USDC", "resource": "/leaderboard?top=5"}
+{"ts": "2026-12-08T09:59:43+00:00", "kind": "api_200_served", "resource": "/leaderboard?top=5", "tx_id": "simtx_ef6497e0c27d90224efae794", "amount": "0.001", "pools_scored": 40}
+{"ts": "2026-12-08T09:59:43+00:00", "kind": "api_402_challenge", "resource": "/leaderboard?top=10", "amount": "0.002", "asset": "TEST-USDC", "pay_to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p"}
+{"ts": "2026-12-08T09:59:43+00:00", "kind": "agent_payment", "agent": "ScoutAgent-7", "tx_id": "simtx_770899e5b3b6d3e4ed1dce0d", "amount": "0.002", "asset": "TEST-USDC", "resource": "/leaderboard?top=10"}
+{"ts": "2026-12-08T09:59:45+00:00", "kind": "api_200_served", "resource": "/leaderboard?top=10", "tx_id": "simtx_770899e5b3b6d3e4ed1dce0d", "amount": "0.002", "pools_scored": 40}
+{"ts": "2026-12-08T09:59:45+00:00", "kind": "api_402_challenge", "resource": "/leaderboard?top=5", "amount": "0.001", "asset": "TEST-USDC", "pay_to": "HuPi7rvxNLMy61FBjJqs4z7U6Rmgmeam3HznhuCNkF6p"}
+{"ts": "2026-12-08T09:59:45+00:00", "kind": "agent_payment", "agent": "ScoutAgent-7", "tx_id": "simtx_1ee56691fafd18df6af8e719", "amount": "0.001", "asset": "TEST-USDC", "resource": "/leaderboard?top=5"}
+{"ts": "2026-12-08T09:59:47+00:00", "kind": "api_200_served", "resource": "/leaderboard?top=5", "tx_id": "simtx_1ee56691fafd18df6af8e719", "amount": "0.001", "pools_scored": 40}
+{"ts": "2026-12-08T09:59:47+00:00", "kind": "api_402_rejected", "tx_id": "simtx_ef6497e0c27d90224efae794", "reason": "proof invalid, underpaid, or already redeemed"}
+{"ts": "2026-12-08T09:59:47+00:00", "kind": "demo_summary", "agent": "ScoutAgent-7", "paid_calls": 3, "spent": "0.008", "agent_balance": "0.002000", "radar_balance": "0.008000", "replay_test": "rejected (402) as expected"}
