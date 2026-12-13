@@ -9,14 +9,14 @@ pool freshness. Every score ships with a factor-by-factor explanation in a
 decision log, so anyone can re-check *why* a token ranked where it did.
 
 Built for the **Long Tail** hackathon (CoinGecko API × Superteam), track:
-**Trading & Financial Markets**.
+**Analytics, Data & Media**.
+
+Demo video (X): https://x.com/liuheng1041443/status/2132077089725808709
 
 > Radar, not financial advice. It surfaces unusual on-chain activity for
 > further research; it never trades and never touches a wallet or a private key.
 
 ## Quick start
-
-No key needed to try it: open the live page at https://hengliu63-stack.github.io/long-tail-radar/ — a dated snapshot generated from CoinGecko onchain data (the page shows its scan time). For a fresh ranking with no key, run the stdlib-only CLI in solana-radar/radar.py, which uses CoinGecko's free public API. The Pro-key path below unlocks the onchain pool endpoints used by the full scoring engine.
 
 Requires Python 3.10+. No third-party dependencies (standard library only).
 
@@ -46,20 +46,6 @@ Each run writes into `output/`:
 | `leaderboard.json` | Full scored list (all pools, all factors) as JSON |
 | `decision_log.jsonl` | Append-only audit log: one JSON line per pool per run |
 | `run-<timestamp>.md` | Frozen copy of that run's leaderboard |
-
-## Screenshots
-
-![Dashboard overview](screenshots/qc-5.png)
-
-*Dashboard overview.*
-
-![Ranked long-tail table](screenshots/qc-28.png)
-
-*Ranked long-tail table.*
-
-![Decision-log detail](screenshots/qc-58.png)
-
-*Decision-log detail.*
 
 ## How the score works (0–100)
 
