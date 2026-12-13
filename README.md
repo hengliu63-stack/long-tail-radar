@@ -16,7 +16,7 @@ Built for the **Long Tail** hackathon (CoinGecko API × Superteam), track:
 
 ## Quick start
 
-No key needed to try it: open the live page (link above) — it fetches CoinGecko's free public API in your browser. Or run the stdlib-only CLI in solana-radar/radar.py, which uses the free public API with no key. The Pro-key path below unlocks the onchain pool endpoints used by the full scoring engine.
+No key needed to try it: open the live page at https://hengliu63-stack.github.io/long-tail-radar/ — a dated snapshot generated from CoinGecko onchain data (the page shows its scan time). For a fresh ranking with no key, run the stdlib-only CLI in solana-radar/radar.py, which uses CoinGecko's free public API. The Pro-key path below unlocks the onchain pool endpoints used by the full scoring engine.
 
 Requires Python 3.10+. No third-party dependencies (standard library only).
 
