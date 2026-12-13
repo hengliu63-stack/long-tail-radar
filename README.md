@@ -45,6 +45,20 @@ Each run writes into `output/`:
 | `decision_log.jsonl` | Append-only audit log: one JSON line per pool per run |
 | `run-<timestamp>.md` | Frozen copy of that run's leaderboard |
 
+## Screenshots
+
+![Dashboard overview](screenshots/qc-5.png)
+
+*Dashboard overview.*
+
+![Ranked long-tail table](screenshots/qc-28.png)
+
+*Ranked long-tail table.*
+
+![Decision-log detail](screenshots/qc-58.png)
+
+*Decision-log detail.*
+
 ## How the score works (0–100)
 
 | Factor | Max | What it measures |
